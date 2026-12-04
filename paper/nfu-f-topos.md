@@ -1,5 +1,5 @@
 ---
-title: A relative consistency theorem for an elementary topos over NFU
+title: An ETCS Foundation for Large Sets over New Foundations with Urelements
 author: Zuhair Al-Johar
 affiliation: University of Baghdad
 date: December 4, 2026
@@ -7,9 +7,9 @@ documentclass: amsart
 fontsize: 11pt
 geometry: margin=1.12in
 abstract: |
-  We extend New Foundations with urelements and primitive type-level pairing by a partial injective coding relation. Two axioms provide set graphs for restrictions of the coding relation and represent subsets by an incidence relation. The resulting category is a nondegenerate elementary topos containing every set of sets, including the set of all sets. For each object there is an object admitting no monomorphism into it. From the consistency of Zermelo–Fraenkel set theory with Choice, expressed in a finite signed-tableau calculus, we obtain consistency of the extension in the same calculus and construct one model whose category also has a natural numbers object, Boolean subobjects, a terminal generator and splitting of epimorphisms. We present the construction formalized in Lean and document the recorded verification.
+  Relative to the consistency of Zermelo–Fraenkel set theory with Choice (ZFC), we construct an expansion of New Foundations with urelements (NFU) whose category of coded set-functions is a model of Lawvere's Elementary Theory of the Category of Sets (ETCS) with Choice. Every ambient set of sets is an object of this category, including the set of all ambient sets. In every model of the expansion axioms the coded category is a nondegenerate elementary topos, and for each object there is an object admitting no monomorphism into it. The category satisfies ETCS with Choice whenever ambient splitting Choice holds. In the constructed model this principle follows from Choice in the source ZFC model. The same expansion witnesses consistency of the extended NFU theory in a finite signed-tableau calculus. We give the construction formalized in Lean and document its verification.
 msc: 03E70, 03C30, 18B25, 03B35
-keywords: New Foundations with urelements, relative consistency, elementary topos, stratified comprehension, Lean
+keywords: New Foundations with urelements, relative consistency, elementary topos, ETCS, stratified comprehension, Lean
 ---
 
 # 1. Introduction
@@ -18,13 +18,17 @@ New Foundations with urelements (NFU) admits a set of all objects because the fo
 
 Our expansion adds a relation $F$ coding certain objects by objects with no members. Its restrictions to the sets of interest have set graphs. A second axiom provides names for subsets and an incidence relation that can be used in stratified graph definitions. The objects include the set of all sets, and their arrows correspond bijectively to the ordinary NFU set graphs between those sets. The background documents [1, 2] motivate the axioms and discuss their foundational implications. The model construction below uses the closed-set argument of the combined Lean development [3].
 
-An elementary topos has finite limits, exponentials and a subobject classifier. A monomorphism is an arrow cancellable on the left, and an epimorphism is cancellable on the right. A section of $f:A\to B$ is a map $r:B\to A$ with $fr=1_B$. Nondegeneracy means the initial and terminal objects are nonisomorphic. The additional conditions describe the categorical structure associated with the elementary theory of the category of sets (ETCS) with Choice. Section 5 specifies the point and recursion conditions.
+An elementary topos has finite limits, exponentials and a subobject classifier. A monomorphism is an arrow cancellable on the left, and an epimorphism is cancellable on the right. A section of $f:A\to B$ is a map $r:B\to A$ with $fr=1_B$. Nondegeneracy means the initial and terminal objects are nonisomorphic. We use the categorical formulation of Lawvere's Elementary Theory of the Category of Sets (ETCS) with Choice [8] as a nondegenerate elementary topos with a terminal generator, a natural numbers object and a section for every epimorphism. A terminal generator means that maps from the terminal object distinguish parallel arrows. The natural numbers object is specified by the recursion property in §5.2. We also verify Boolean subobjects explicitly in §5.1.
 
 **Theorem 1.** Let $T$ be the theory of §2, and write $\operatorname{Con}_{\rm tab}$ for absence of a finite refutation in the calculus of §6.
 
 1. In every model of $T$, the coded category is a nondegenerate elementary topos. It contains every set of sets and the set of all sets. For each object $A$ there is an object admitting no monomorphism into $A$. Neither the domain of $F$ nor its subclass of objects with no members is represented by a set.
 2. If $\operatorname{Con}_{\rm tab}(\mathrm{ZFC})$ holds, then $\operatorname{Con}_{\rm tab}(T)$ holds. A single model of $T$ satisfies part 1 and has a coded category with a natural numbers object, Boolean subobjects, a terminal generator and a section for every epimorphism.
 3. In any model of $T$, the four additional properties in part 2 hold together if and only if every surjective NFU set-function between NFU sets has a section given by an NFU set-function.
+
+**Corollary (ETCS on large NFU sets).** If $\operatorname{Con}_{\rm tab}(\mathrm{ZFC})$ holds, there exists a model of the extension $T$ of NFU whose coded category is a model of Lawvere's ETCS with Choice and in which every ambient set of sets, including the set of all ambient sets, is an object of that category.
+
+Theorem 1(2) gives all the required properties in a single expansion. More generally, the coded category of every model of $T$ with ambient splitting Choice is a model of ETCS with Choice by Theorem 1(1) and (3). Ambient splitting Choice is the requirement that every surjective NFU set-function between ambient sets has an NFU set-function section. The base axioms already give a nondegenerate elementary topos with a terminal generator, Boolean subobjects and a natural numbers object.
 
 
 # 2. Axioms and graph coordinates
@@ -152,7 +156,7 @@ The ZFC axioms are Extensionality, Empty Set, Pairing, Union, Powerset, Infinity
 
 The completeness proof enumerates ground sentences and extends a consistent positive theory to a consistent set of signed ground formulas. At each step cut allows a consistent choice of sign. Fresh parameter extensions give witnesses for false universals and names for ground terms. The carrier is the quotient of parameter names by positive equality, with operations and relations induced by the term names and positive atoms. Congruence ensures independence of representatives. The truth lemma follows by induction on formulas, using the fact that every element is named and the witnesses for negative universals exist. Consequently tableau consistency of ZFC gives a model of its semantic axioms. Conversely, soundness follows by induction on a finite refutation tree: a context all of whose signed assertions hold cannot have a refutation. Applied to the expansion just constructed, this gives tableau consistency of $T$. The same expansion has the categorical structure proved in §§3 and 5, which establishes Theorem 1(2).
 
-The combined Lean endpoint `relative_etcs_consistency` asserts that `ConZFC` implies both `ConTarget` and `HasETCSTargetModel`. The endpoint `relative_etcs_model` starts directly from a ZFC model. The conditional endpoint `etcs_from_axioms` supplies the graph identification and the equivalence of the four additional properties with ambient splitting Choice. The consistency predicate on the target side is for the original $T$ and the four enhancements are model properties.
+The combined Lean endpoint `relative_etcs_consistency` asserts that `ConZFC` implies both `ConTarget` and `HasETCSTargetModel`. The endpoint `relative_etcs_model` starts directly from a ZFC model. The conditional endpoint `etcs_from_axioms` supplies the graph identification and the equivalence of the four additional properties with ambient splitting Choice. The consistency predicate on the target side is for the original $T$. The ETCS corollary reads off the categorical properties of the same witness supplied by the combined endpoint.
 
 The typed presentation of graph proofs attaches a natural level and a name to each variable and permits parameters. Its erasure assigns distinct even names to level–name pairs and disjoint odd names to finite parameter occurrences. Induction on formulas shows that the change in valuations commutes with the quantifier updates. Conversely, on the finite support of a frozen formula, shift all levels of its integer certificate by one common offset large enough to make them natural. Interpret each original name at its assigned level in the typed syntax. Evaluation is preserved for every valuation, including at quantifiers. This is the reverse coverage endpoint `etcs_schema_coverage`. Thus the two presentations use the same stratified comprehension on the same carrier.
 
@@ -184,6 +188,8 @@ The pinned manifest and the scripts named `verify-combined.sh` and `check-unifie
 
 # 8. Conclusion and discussion
 
+The category constructed from a model of ZFC is a model of ETCS with Choice that contains the set of all ambient sets as an object. The same argument gives an ETCS interpretation in every model of the extension with ambient splitting Choice. The combination of ordinary categorical operations and this object class is the foundational consequence of the relative consistency theorem.
+
 The first background document [1] motivates two ways of treating subsets. In ambient NFU the set of set-subsets of $A$ is defined by a formula with the subset and $A$ at the same level. The direct membership relation on pairs of a subset and one of its elements has a different level constraint. PR supplies names admitting a same-level incidence graph. The exponential construction uses that graph, and the diagonal argument uses it to show that no object dominates all objects by monomorphisms. The universal NFU set itself is outside the categorical object class. If it were an object, every element of the entire universe would be in $D$, and the universal set would represent $D$. The set of all ambient sets belongs to the category because F3 supplies codes for all its members. It is also the ambient powerset of the universal set, since every ambient set is a set-subset of that universal set.
 
 The importance notes [2] discuss Cantorian size. A set is Cantorian if it is equinumerous by a set-function with its singleton image, and strongly Cantorian if the singleton correspondence itself has a set graph. The theorem includes $S_{\rm all}$ in the category directly by sethood and F3. The cardinal inequalities proposed in the notes are outside the formal endpoints presented here. Forster, Lewicki and Vidrine [5] analyze type raising and related categorical constructions in stratified set theory, including an elementary topos on the strongly Cantorian sets. The construction here works on objects specified by the coding domain, gives ordinary exponentials on those objects and derives a natural numbers object by the tagging construction, without a separate Axiom of Counting. Their work on the stratified Yoneda lemma and small maps addresses further structure beyond the present universal properties.
@@ -205,3 +211,4 @@ OpenAI's ChatGPT (Codex) assisted with manuscript drafting, reconstruction of th
 5. T. Forster, A. Lewicki and A. Vidrine, *Category theory with stratified set theory*, arXiv:1911.04704 (2019), <https://arxiv.org/abs/1911.04704>.
 6. S. Feferman, *Foundations of unlimited category theory: What remains to be done*, Review of Symbolic Logic **6** (2013), 6–15, <https://doi.org/10.1017/S1755020312000111>.
 7. R. B. Jensen, *On the consistency of a slight (?) modification of Quine's New Foundations*, Synthese **19** (1969), 250–263.
+8. F. W. Lawvere, *An elementary theory of the category of sets*, Proceedings of the National Academy of Sciences **52** (1964), 1506–1511, <https://doi.org/10.1073/pnas.52.6.1506>.
