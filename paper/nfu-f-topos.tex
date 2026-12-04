@@ -49,35 +49,37 @@
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
 \hypersetup{
-  pdftitle={A relative consistency theorem for an elementary topos over NFU},
+  pdftitle={An ETCS Foundation for Large Sets over New Foundations with Urelements},
   pdfauthor={Zuhair Al-Johar},
   pdfkeywords={New Foundations with urelements, relative consistency,
-elementary topos, stratified comprehension, Lean},
+elementary topos, ETCS, stratified comprehension, Lean},
   hidelinks,
   pdfcreator={LaTeX via pandoc}}
 
-\title[An elementary topos over NFU]{A relative consistency theorem for an elementary topos over NFU}
+\title[An ETCS foundation for large sets]{An ETCS Foundation for Large Sets over New Foundations with
+Urelements}
 \author{Zuhair Al-Johar}
 \thanks{University of Baghdad.}
 \subjclass[2020]{03E70, 03C30, 18B25, 03B35}
-\keywords{New Foundations with urelements, relative consistency, elementary topos, stratified comprehension, Lean}
+\keywords{New Foundations with urelements, relative consistency, elementary topos, ETCS, stratified comprehension, Lean}
 \setlength{\emergencystretch}{2em}
 \date{December 4, 2026}
 
 \begin{document}
 \begin{abstract}
-We extend New Foundations with urelements and primitive type-level
-pairing by a partial injective coding relation. Two axioms provide set
-graphs for restrictions of the coding relation and represent subsets by
-an incidence relation. The resulting category is a nondegenerate
-elementary topos containing every set of sets, including the set of all
-sets. For each object there is an object admitting no monomorphism into
-it. From the consistency of Zermelo--Fraenkel set theory with Choice,
-expressed in a finite signed-tableau calculus, we obtain consistency of
-the extension in the same calculus and construct one model whose
-category also has a natural numbers object, Boolean subobjects, a
-terminal generator and splitting of epimorphisms. We present the
-construction formalized in Lean and document the recorded verification.
+Relative to the consistency of Zermelo--Fraenkel set theory with Choice
+(ZFC), we construct an expansion of New Foundations with urelements
+(NFU) whose category of coded set-functions is a model of Lawvere's
+Elementary Theory of the Category of Sets (ETCS) with Choice. Every
+ambient set of sets is an object of this category, including the set of
+all ambient sets. In every model of the expansion axioms the coded
+category is a nondegenerate elementary topos, and for each object there
+is an object admitting no monomorphism into it. The category satisfies
+ETCS with Choice whenever ambient splitting Choice holds. In the
+constructed model this principle follows from Choice in the source ZFC
+model. The same expansion witnesses consistency of the extended NFU
+theory in a finite signed-tableau calculus. We give the construction
+formalized in Lean and document its verification.
 \end{abstract}
 \maketitle
 
@@ -109,10 +111,14 @@ An elementary topos has finite limits, exponentials and a subobject
 classifier. A monomorphism is an arrow cancellable on the left, and an
 epimorphism is cancellable on the right. A section of \(f:A\to B\) is a
 map \(r:B\to A\) with \(fr=1_B\). Nondegeneracy means the initial and
-terminal objects are nonisomorphic. The additional conditions describe
-the categorical structure associated with the elementary theory of the
-category of sets (ETCS) with Choice. Section 5 specifies the point and
-recursion conditions.
+terminal objects are nonisomorphic. We use the categorical formulation
+of Lawvere's Elementary Theory of the Category of Sets (ETCS) with
+Choice {[}8{]} as a nondegenerate elementary topos with a terminal
+generator, a natural numbers object and a section for every epimorphism.
+A terminal generator means that maps from the terminal object
+distinguish parallel arrows. The natural numbers object is specified by
+the recursion property in §5.2. We also verify Boolean subobjects
+explicitly in §5.1.
 
 \textbf{Theorem 1.} Let \(T\) be the theory of §2, and write
 \(\operatorname{Con}_{\rm tab}\) for absence of a finite refutation in
@@ -138,6 +144,20 @@ the calculus of §6.
   together if and only if every surjective NFU set-function between NFU
   sets has a section given by an NFU set-function.
 \end{enumerate}
+
+\textbf{Corollary (ETCS on large NFU sets).} If
+\(\operatorname{Con}_{\rm tab}(\mathrm{ZFC})\) holds, there exists a
+model of the extension \(T\) of NFU whose coded category is a model of
+Lawvere's ETCS with Choice and in which every ambient set of sets,
+including the set of all ambient sets, is an object of that category.
+
+Theorem 1(2) gives all the required properties in a single expansion.
+More generally, the coded category of every model of \(T\) with ambient
+splitting Choice is a model of ETCS with Choice by Theorem 1(1) and (3).
+Ambient splitting Choice is the requirement that every surjective NFU
+set-function between ambient sets has an NFU set-function section. The
+base axioms already give a nondegenerate elementary topos with a
+terminal generator, Boolean subobjects and a natural numbers object.
 
 \section{Axioms and graph
 coordinates}\label{axioms-and-graph-coordinates}
@@ -547,7 +567,8 @@ starts directly from a ZFC model. The conditional endpoint
 \texttt{etcs\_from\_axioms} supplies the graph identification and the
 equivalence of the four additional properties with ambient splitting
 Choice. The consistency predicate on the target side is for the original
-\(T\) and the four enhancements are model properties.
+\(T\). The ETCS corollary reads off the categorical properties of the
+same witness supplied by the combined endpoint.
 
 The typed presentation of graph proofs attaches a natural level and a
 name to each variable and permits parameters. Its erasure assigns
@@ -667,6 +688,13 @@ versions.
 
 \section{Conclusion and discussion}\label{conclusion-and-discussion}
 
+The category constructed from a model of ZFC is a model of ETCS with
+Choice that contains the set of all ambient sets as an object. The same
+argument gives an ETCS interpretation in every model of the extension
+with ambient splitting Choice. The combination of ordinary categorical
+operations and this object class is the foundational consequence of the
+relative consistency theorem.
+
 The first background document {[}1{]} motivates two ways of treating
 subsets. In ambient NFU the set of set-subsets of \(A\) is defined by a
 formula with the subset and \(A\) at the same level. The direct
@@ -720,6 +748,7 @@ least-relation construction in the NFU expansion. Categorical Choice
 follows from internal ZFC Choice on the very same witness that
 establishes the original topos properties.
 
+\begin{samepage}
 \section*{Declaration of AI-assisted
 work}\label{declaration-of-ai-assisted-work}
 \addcontentsline{toc}{section}{Declaration of AI-assisted work}
@@ -730,6 +759,8 @@ comparison with the verification records, replay of the native Lean
 checks and preparation of the PDF, LaTeX and Markdown versions. The
 formal results and recorded checks are attributed to the cited Lean
 development and verification evidence.
+
+\end{samepage}
 
 \section*{References}\label{references}
 \addcontentsline{toc}{section}{References}
@@ -761,6 +792,10 @@ development and verification evidence.
 \item
   R. B. Jensen, \emph{On the consistency of a slight (?) modification of
   Quine's New Foundations}, Synthese \textbf{19} (1969), 250--263.
+\item
+  F. W. Lawvere, \emph{An elementary theory of the category of sets},
+  Proceedings of the National Academy of Sciences \textbf{52} (1964),
+  1506--1511, \url{https://doi.org/10.1073/pnas.52.6.1506}.
 \end{enumerate}
 
 \end{document}
