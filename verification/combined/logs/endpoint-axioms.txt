@@ -1,0 +1,8 @@
+'NFUTopos.relative_model_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.topos_from_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.relative_syntactic_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.etcs_from_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.relative_etcs_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.relative_etcs_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.etcs_schema_coverage' depends on axioms: [propext, Quot.sound]
+'NFUETCS.Audit.induction_and_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -9,7 +9,7 @@ for name, digest in manifest.items():
     if actual != digest:
         sys.exit(f'FROZEN SPECIFICATION MISMATCH: {name}')
 print(f'Frozen source hashes match ({len(manifest)} files).')
-for p in list((root/'NFUTopos').glob('*.lean')) + [root/'NFUTopos.lean', root/'Solution.lean']:
+for p in list((root/'NFUTopos').glob('*.lean')) + [root/name for name in ('NFUTopos.lean', 'Solution.lean', 'NFUETCS.lean', 'AuditNFUETCS.lean', 'Combined.lean', 'UnifiedProof.lean')]:
     # Simple lexical check: remove nested Lean block comments and line comments.
     s = p.read_text(); out = []; i = 0; depth = 0
     while i < len(s):
@@ -25,7 +25,7 @@ for p in list((root/'NFUTopos').glob('*.lean')) + [root/'NFUTopos.lean', root/'S
     s = ''.join(out)
     if re.search(r'\b(sorry|admit|sorryAx|axiom|unsafe)\b', s):
         sys.exit(f'Forbidden proof token in {p.name}')
-    if re.search(r'^\s*import\s+Challenge\b', s, re.M):
+    if re.search(r'^\s*import\s+(?:Challenge|CombinedChallenge)\b', s, re.M):
         sys.exit(f'Challenge imported by solution: {p.name}')
 print('Static source placeholder/import scan: PASS (Challenge excluded).')
 json.loads((root/'comparator.json').read_text())

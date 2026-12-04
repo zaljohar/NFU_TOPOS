@@ -1,0 +1,623 @@
+UnifiedProof.lean:788:21: warning: Variable name `B` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _B
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:795:22: warning: Variable name `C` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _C
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:902:29: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:991:62: warning: This simp argument is unused:
+  Formula.con
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:991:75: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:991:88: warning: This simp argument is unused:
+  Formula.ex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.dis, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1003:70: warning: This simp argument is unused:
+  Formula.neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.con, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1003:83: warning: This simp argument is unused:
+  Formula.con
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1003:96: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1003:109: warning: This simp argument is unused:
+  Formula.ex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.dis, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1015:104: warning: This simp argument is unused:
+  Formula.con
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1015:130: warning: This simp argument is unused:
+  Formula.ex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.dis, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1027:140: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1039:140: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1051:96: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1063:117: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1075:117: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1087:119: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1099:119: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1111:119: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1123:161: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1135:161: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1147:138: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1159:117: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1171:138: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1183:138: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1207:204: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1219:182: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1231:224: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1243:266: warning: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1255:104: warning: This simp argument is unused:
+  Formula.con
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:1255:130: warning: This simp argument is unused:
+  Formula.ex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.dis, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:2048:46: warning: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:2049:5: warning: Variable name `htruth` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htruth
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:2086:5: warning: Variable name `htruth` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htruth
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:2380:5: warning: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:2794:28: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+UnifiedProof.lean:2904:28: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+UnifiedProof.lean:2947:26: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+UnifiedProof.lean:2949:26: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+UnifiedProof.lean:3006:23: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:3512:16: warning: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:3596:22: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+UnifiedProof.lean:3692:6: warning: Unused tactic linter: `change p.eval _ (update (tupleVal (L.ofFun W c) a) j (L.ofFun W f))` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+UnifiedProof.lean:3853:14: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+UnifiedProof.lean:3853:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+UnifiedProof.lean:3975:12: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+UnifiedProof.lean:3979:12: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+UnifiedProof.lean:3975:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+UnifiedProof.lean:3979:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+UnifiedProof.lean:4969:15: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+UnifiedProof.lean:4969:52: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+UnifiedProof.lean:5318:54: warning: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [opairCode, IsOPair, update, ha, hb, hp, ha', hb', hp']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5371:43: warning: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [powerCode, IsPower, update, hi, hj, hi']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5695:43: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transitiveAtCode, Transitive, update, h2, h3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5695:49: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transitiveAtCode, Transitive, update, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5745:48: warning: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h2, h3, h4, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5745:51: warning: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h3, h4, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5745:54: warning: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h2, h4, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5745:57: warning: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h2, h3, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5745:60: warning: This simp argument is unused:
+  h5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h2, h3, h4, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:5745:63: warning: This simp argument is unused:
+  h6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h2, h3, h4, h5]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:6453:37: warning: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:6625:86: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+UnifiedProof.lean:6625:95: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+UnifiedProof.lean:6980:28: warning: This simp argument is unused:
+  h₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [intIndex, indexInt, h₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7076:88: warning: This simp argument is unused:
+  h₁₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7078:86: warning: This simp argument is unused:
+  hr₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, hr₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7078:90: warning: This simp argument is unused:
+  hr₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, hr₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7592:24: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+UnifiedProof.lean:7625:28: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+UnifiedProof.lean:7752:16: warning: This simp argument is unused:
+  update
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, hjk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7753:37: warning: This simp argument is unused:
+  update
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7765:16: warning: This simp argument is unused:
+  update
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7848:14: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, h, h']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7900:19: warning: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finiteTy, l, List.getElem?_range, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:7900:37: warning: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finiteTy, l, List.getElem?_map, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:8175:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [decideSign, ht]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+UnifiedProof.lean:8177:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [decideSign, ht]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+UnifiedProof.lean:8391:31: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+UnifiedProof.lean:8418:27: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+UnifiedProof.lean:8609:16: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:8691:44: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:8693:44: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:9017:23: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9017:25: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9023:23: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9023:25: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9183:9: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9187:12: warning: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9416:42: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9416:59: warning: Variable name `hj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9439:50: warning: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+UnifiedProof.lean:9439:67: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'NFUETCS.Theory.natural_numbers_object' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUETCS.Theory.boolean_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUETCS.Theory.well_pointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUETCS.Theory.choice_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUETCS.Theory.four_properties_iff_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUETCS.Theory.four_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+UnifiedProof.lean:10056:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [erase, eval_neg, Formula.eval, NFUETCS.Formula.eval, he, not_forall, not_not]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+UnifiedProof.lean:10056:6: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [erase, eval_neg, Formula.eval, NFUETCS.Formula.eval, he, not_forall, not_not]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+UnifiedProof.lean:10057:6: warning: Unused tactic linter: `simp only [erase, Formula.eval, NFUETCS.Formula.eval, he]` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+UnifiedProof.lean:10057:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+UnifiedProof.lean:10080:31: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+UnifiedProof.lean:10285:50: warning: This simp argument is unused:
+  Data.pairVal
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fiberCode, update, eval_taggedPair d.zfc, Data.tag]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:10285:64: warning: This simp argument is unused:
+  Data.tag
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fiberCode, update, eval_taggedPair d.zfc, Data.pairVal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UnifiedProof.lean:10371:4: warning: Unused tactic linter: `change
+  (NFUETCS.Theory.graphF 0 f).eval (M).L (NFUETCS.put (M).valuation 0 0 e) ↔ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+UnifiedProof.lean:10519:89: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'NFUETCS.Audit.lookup_bound' depends on axioms: [propext]
+'NFUETCS.Audit.lookup_other' depends on axioms: [propext]
+'NFUETCS.Audit.lookup_shadowed' depends on axioms: [propext, Quot.sound]
+'NFUETCS.Audit.induction_and_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUETCS.Audit.conditional_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUETCS.Audit.eraseTerm_eval' depends on axioms: [propext, Quot.sound]
+'NFUETCS.Audit.eraseFormula_eval' depends on axioms: [propext, Quot.sound]

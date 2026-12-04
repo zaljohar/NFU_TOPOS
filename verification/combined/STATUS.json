@@ -1,0 +1,31 @@
+{
+  "native_build": "PASS",
+  "unified_trust_zero": "PASS",
+  "modular_exact_statement_comparator": "PASS",
+  "statements_compared": 14,
+  "comparator_execution": "PARANOID_IN_WORKSPACE_SANDBOX",
+  "standard_driver": "BUBBLEWRAP_UID_MAP_BLOCKED_AFTER_NATIVE_CHECKS",
+  "direct_unified_vs_modular_comparator": "CONST_MISMATCH_LOG_RETAINED",
+  "modular_and_unified_kernel_checks": {
+    "leanchecker_paranoid": "PASS",
+    "lean4lean": "PASS",
+    "nanoda": "PASS",
+    "con_leche": "PASS",
+    "con_ron": "PASS"
+  },
+  "semantic_audits": {
+    "S1": "PASS_IN_DOCUMENTED_SCOPE",
+    "S2": "PASS_IN_DOCUMENTED_SCOPE",
+    "S3": "PASS_IN_DOCUMENTED_SCOPE",
+    "S4": "PASS_IN_DOCUMENTED_SCOPE",
+    "S5": "PASS_IN_DOCUMENTED_SCOPE",
+    "S6": "PASS_IN_DOCUMENTED_SCOPE",
+    "S7": "PASS_IN_DOCUMENTED_SCOPE"
+  },
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unified_sha256": "1a8a2c7ab05e60d581a08f2305bead746d40e89abc7fde821a5313738909f44a"
+}
