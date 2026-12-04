@@ -14,12 +14,26 @@ jobs:
           curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
           "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
-      - name: Fetch declared Mathlib release
+          lean_bin="$("$HOME/.elan/bin/lean" --print-prefix)/bin"
+          echo "$lean_bin" >> "$GITHUB_PATH"
+      - name: Check bundled independent kernel binaries
+        shell: bash
         run: |
-          lake update
-          lake exe cache get
-      - name: Run native and independent checker suite
+          lean_bin="$(lean --print-prefix)/bin"
+          for checker in leanchecker-paranoid lean4lean nanoda_bin con-leche con-ron; do
+            test -x "$lean_bin/$checker"
+            command -v "$checker"
+          done
+      - name: Fetch pinned Mathlib dependencies
+        run: |
+          lake exe cache get Mathlib.Order.Filter.Ultrafilter.Defs Mathlib.Order.Filter.AtTopBot.Finset Mathlib.Tactic.Tauto Mathlib.Tactic.DeriveEncodable Mathlib.Data.Nat.Pairing
+          git diff --exit-code -- lean-toolchain lake-manifest.json
+      - name: Run native and independent checker suite (original endpoints)
         run: bash scripts/five-lock.sh
+      - name: Verify all fourteen combined NFU and ETCS endpoints
+        run: bash scripts/verify-combined.sh
+      - name: Independently check the unified proof export
+        run: bash scripts/check-unified-kernels.sh
       - name: Preserve logs (including failed runs)
         if: always()
         uses: actions/upload-artifact@v4
