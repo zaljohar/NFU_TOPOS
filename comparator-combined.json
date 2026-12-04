@@ -1,0 +1,26 @@
+{
+  "challenge_module": "CombinedChallenge",
+  "solution_module": "Combined",
+  "theorem_names": [
+    "NFUTopos.relative_model_consistency",
+    "NFUTopos.topos_from_axioms",
+    "NFUTopos.relative_syntactic_consistency",
+    "NFUTopos.etcs_from_axioms",
+    "NFUTopos.relative_etcs_model",
+    "NFUTopos.relative_etcs_consistency",
+    "NFUTopos.etcs_schema_coverage",
+    "NFUETCS.Theory.natural_numbers_object",
+    "NFUETCS.Theory.boolean_subsets",
+    "NFUETCS.Theory.well_pointed",
+    "NFUETCS.Theory.choice_iff",
+    "NFUETCS.Theory.four_properties",
+    "NFUETCS.Theory.four_properties_iff_choice",
+    "NFUETCS.Audit.induction_and_recursion"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
