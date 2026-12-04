@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""Static preflight only; not a proof checker or semantic audit."""
+from pathlib import Path
+import hashlib, json, re, sys, tomllib
+root = Path(__file__).resolve().parents[1]
+manifest = json.loads((root/'verification/frozen.json').read_text())
+for name, digest in manifest.items():
+    actual = hashlib.sha256((root/name).read_bytes()).hexdigest()
+    if actual != digest:
+        sys.exit(f'FROZEN SPECIFICATION MISMATCH: {name}')
+print(f'Frozen source hashes match ({len(manifest)} files).')
+for p in list((root/'NFUTopos').glob('*.lean')) + [root/'NFUTopos.lean', root/'Solution.lean']:
+    # Simple lexical check: remove nested Lean block comments and line comments.
+    s = p.read_text(); out = []; i = 0; depth = 0
+    while i < len(s):
+        if s.startswith('/-', i): depth += 1; i += 2; continue
+        if depth:
+            if s.startswith('-/', i): depth -= 1; i += 2
+            else: i += 1
+            continue
+        if s.startswith('--', i):
+            j = s.find('\n', i); i = len(s) if j == -1 else j; continue
+        out.append(s[i]); i += 1
+    if depth: sys.exit(f'Unclosed comment: {p.name}')
+    s = ''.join(out)
+    if re.search(r'\b(sorry|admit|sorryAx|axiom|unsafe)\b', s):
+        sys.exit(f'Forbidden proof token in {p.name}')
+    if re.search(r'^\s*import\s+Challenge\b', s, re.M):
+        sys.exit(f'Challenge imported by solution: {p.name}')
+print('Static source placeholder/import scan: PASS (Challenge excluded).')
+json.loads((root/'comparator.json').read_text())
+tomllib.loads((root/'lakefile.toml').read_text())
+print('JSON/TOML parse: PASS. No Lean or semantic claim follows.')

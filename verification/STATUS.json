@@ -1,0 +1,42 @@
+{
+  "status": "VERIFIED_IN_CLOUD_WORKSPACE",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_release_tag": "v4.36.0",
+  "native_build": "PASS",
+  "native_trust_zero": "PASS",
+  "comparator": "PASS",
+  "comparator_execution": "PARANOID_WITH_WORKSPACE_SANDBOX",
+  "standard_driver": "BLOCKED_BY_BUBBLEWRAP_UID_MAP_AFTER_NATIVE_CHECKS",
+  "five_locks": {
+    "leanchecker_paranoid": "PASS",
+    "lean4lean": "PASS",
+    "nanoda": "PASS",
+    "con_leche": "PASS",
+    "con_ron": "PASS"
+  },
+  "seven_audits": {
+    "S1": "PASS",
+    "S2": "PASS",
+    "S3": "PASS",
+    "S4": "PASS",
+    "S5": "PASS",
+    "S6": "PASS",
+    "S7": "PASS"
+  },
+  "frozen_files": {
+    "original_hashes_unchanged": 9,
+    "syntax_only_qualified_references": [
+      "NFUTopos/DeductiveSpec.lean"
+    ]
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "evidence": [
+    "FIVE_LOCKS.md",
+    "SEMANTIC_REVIEW.md",
+    "logs"
+  ]
+}

@@ -1,0 +1,529 @@
+Frozen source hashes match (10 files).
+Static source placeholder/import scan: PASS (Challenge excluded).
+JSON/TOML parse: PASS. No Lean or semantic claim follows.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+⚠ [13/702] Replayed NFUTopos.CategorySpec
+warning: NFUTopos/CategorySpec.lean:37:21: Variable name `B` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _B
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NFUTopos/CategorySpec.lean:44:22: Variable name `C` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _C
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [17/702] Replayed NFUTopos.CategoryLemmas
+warning: NFUTopos/CategoryLemmas.lean:39:29: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [19/702] Replayed NFUTopos.ComprehensionInstances
+warning: NFUTopos/ComprehensionInstances.lean:61:62: This simp argument is unused:
+  Formula.con
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:61:75: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:61:88: This simp argument is unused:
+  Formula.ex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.dis, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:73:70: This simp argument is unused:
+  Formula.neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.con, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:73:83: This simp argument is unused:
+  Formula.con
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:73:96: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:73:109: This simp argument is unused:
+  Formula.ex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.dis, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:85:104: This simp argument is unused:
+  Formula.con
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:85:130: This simp argument is unused:
+  Formula.ex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.dis, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:97:140: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:109:140: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:121:96: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:133:117: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:145:117: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:157:119: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:169:119: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:181:119: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:193:161: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:205:161: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:217:138: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:229:117: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:241:138: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:253:138: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:277:204: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:289:182: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:301:224: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:313:266: This simp argument is unused:
+  Formula.dis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:325:104: This simp argument is unused:
+  Formula.con
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.dis, Formula.ex, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ComprehensionInstances.lean:325:130: This simp argument is unused:
+  Formula.ex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Formula.stratified, Formula.neg, Formula.con, Formula.dis, Term.wellTyped, Term.level]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [27/702] Replayed NFUTopos.Classifier
+warning: NFUTopos/Classifier.lean:53:46: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NFUTopos/Classifier.lean:54:5: Variable name `htruth` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htruth
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NFUTopos/Classifier.lean:91:5: Variable name `htruth` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htruth
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [29/702] Replayed NFUTopos.Exponentials
+warning: NFUTopos/Exponentials.lean:207:5: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [39/702] Replayed NFUTopos.ZFLogic
+warning: NFUTopos/ZFLogic.lean:89:28: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [41/702] Replayed NFUTopos.SkolemHull
+warning: NFUTopos/SkolemHull.lean:61:28: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NFUTopos/SkolemHull.lean:104:26: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: NFUTopos/SkolemHull.lean:106:26: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NFUTopos/SkolemHull.lean:163:23: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [49/702] Replayed NFUTopos.UltraCore
+warning: NFUTopos/UltraCore.lean:47:16: Variable name `f` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _f
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NFUTopos/UltraCore.lean:131:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [1716/1785] Replayed NFUTopos.EMCompactness
+warning: NFUTopos/EMCompactness.lean: imports `Mathlib.Order.Filter.Ultrafilter.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NFUTopos/EMCompactness.lean: imports `Mathlib.Order.Filter.AtTopBot.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NFUTopos/EMCompactness.lean:62:6: Unused tactic linter: `change p.eval _ (update (tupleVal (L.ofFun W c) a) j (L.ofFun W f))` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [1717/1785] Ran NFUTopos.EMCompactness:irArts
+warning: NFUTopos/EMCompactness.lean: imports `Mathlib.Order.Filter.Ultrafilter.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NFUTopos/EMCompactness.lean: imports `Mathlib.Order.Filter.AtTopBot.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1718/1785] Replayed NFUTopos.EMFinite
+warning: NFUTopos/EMFinite.lean:73:14: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NFUTopos/EMFinite.lean:73:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: NFUTopos/EMFinite.lean:195:12: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NFUTopos/EMFinite.lean:199:12: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NFUTopos/EMFinite.lean:195:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: NFUTopos/EMFinite.lean:199:12: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1726/1785] Replayed NFUTopos.ZFCOrdinalShift
+warning: NFUTopos/ZFCOrdinalShift.lean:157:15: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: NFUTopos/ZFCOrdinalShift.lean:157:52: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [1730/1785] Replayed NFUTopos.ZFCFiniteRecursion
+warning: NFUTopos/ZFCFiniteRecursion.lean:170:54: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [opairCode, IsOPair, update, ha, hb, hp, ha', hb', hp']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCFiniteRecursion.lean:223:43: This simp argument is unused:
+  hk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [powerCode, IsPower, update, hi, hj, hi']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCFiniteRecursion.lean:547:43: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transitiveAtCode, Transitive, update, h2, h3]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCFiniteRecursion.lean:547:49: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [transitiveAtCode, Transitive, update, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1732/1785] Replayed NFUTopos.ZFCLimitOrdinal
+warning: NFUTopos/ZFCLimitOrdinal.lean:33:48: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h2, h3, h4, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCLimitOrdinal.lean:33:51: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h3, h4, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCLimitOrdinal.lean:33:54: This simp argument is unused:
+  h3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h2, h4, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCLimitOrdinal.lean:33:57: This simp argument is unused:
+  h4
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h2, h3, h5, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCLimitOrdinal.lean:33:60: This simp argument is unused:
+  h5
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h2, h3, h4, h6]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCLimitOrdinal.lean:33:63: This simp argument is unused:
+  h6
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ordinalAtCode, Ordinal, Transitive, update, h1, h2, h3, h4, h5]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1738/1785] Replayed NFUTopos.ZFCConcrete
+warning: NFUTopos/ZFCConcrete.lean:59:37: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NFUTopos/ZFCConcrete.lean:231:86: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: NFUTopos/ZFCConcrete.lean:231:95: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [1742/1785] Replayed NFUTopos.ZFCConcreteTranslation
+warning: NFUTopos/ZFCConcreteTranslation.lean:28:28: This simp argument is unused:
+  h₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [intIndex, indexInt, h₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCConcreteTranslation.lean:124:88: This simp argument is unused:
+  h₁₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCConcreteTranslation.lean:126:86: This simp argument is unused:
+  hr₁
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, hr₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/ZFCConcreteTranslation.lean:126:90: This simp argument is unused:
+  hr₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, hr₁]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1764/1785] Replayed NFUTopos.DeductiveSpec
+warning: NFUTopos/DeductiveSpec.lean: imports `Mathlib.Tactic.DeriveEncodable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1765/1785] Ran NFUTopos.DeductiveSpec:irArts
+warning: NFUTopos/DeductiveSpec.lean: imports `Mathlib.Tactic.DeriveEncodable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1766/1785] Replayed NFUTopos.DeductiveSyntax
+warning: NFUTopos/DeductiveSyntax.lean: imports `Mathlib.Tactic.Tauto` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NFUTopos/DeductiveSyntax.lean:80:24: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: NFUTopos/DeductiveSyntax.lean:113:28: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [1767/1785] Ran NFUTopos.DeductiveSyntax:irArts
+warning: NFUTopos/DeductiveSyntax.lean: imports `Mathlib.Tactic.Tauto` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1770/1785] Replayed NFUTopos.DeductiveEncoding
+warning: NFUTopos/DeductiveEncoding.lean:68:14: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, h, h']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/DeductiveEncoding.lean:120:19: This simp argument is unused:
+  List.getElem?_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finiteTy, l, List.getElem?_range, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/DeductiveEncoding.lean:120:37: This simp argument is unused:
+  List.getElem?_range
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [finiteTy, l, List.getElem?_map, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1772/1785] Replayed NFUTopos.HenkinSaturation
+warning: NFUTopos/HenkinSaturation.lean:135:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [decideSign, ht]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: NFUTopos/HenkinSaturation.lean:137:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [decideSign, ht]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1774/1785] Replayed NFUTopos.HenkinGround
+warning: NFUTopos/HenkinGround.lean:59:31: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: NFUTopos/HenkinGround.lean:86:27: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+⚠ [1776/1785] Replayed NFUTopos.HenkinTruth
+warning: NFUTopos/HenkinTruth.lean:167:16: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NFUTopos/HenkinTruth.lean:249:44: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NFUTopos/HenkinTruth.lean:251:44: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [update, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (1785 jobs).
+Endpoint names present; this is not a proof check.
+bwrap: setting up uid map: Read-only file system
+error: Child exited with 1
+Resolving dependencies

@@ -1,0 +1,33 @@
+# Semantic review of the repaired Lean development
+
+The scope is the three endpoint statements in the supplied challenge and the seven acceptance conditions in `SEVEN_AUDITS.md`. The proof is an external, relative consistency result. `ConZFC` and `ConTarget` refer to absence of a finite signed-tableau refutation in the specified calculus.
+
+## S1 — Language and binding fidelity
+
+**Pass.** The original NFU terms contain variables and the primitive binary pair operation. `Term.wellTyped` equates the operand types, and the pair has that same type. `Formula` has membership, equality, sethood, falsity, implication and universal quantification. Its quantifier evaluator updates the valuation exactly at the bound name. `Formula.freshen_even` in `Binding.lean` formally gives distinct fresh binders and semantic equivalence after relocating free names to even indices, including across shadowing. `fromNF` recursively encodes the original language, while `P.code` occurs in expanded axiom templates. Auxiliary tableau parameters are distinct from variables. `ZFFormula` and `fromZF` use the pure equality-and-membership fragment.
+
+## S2 — Axiom fidelity
+
+**Pass.** `Expansion.Axioms` includes nonemptiness, membership-implies-sethood, set extensionality, injective pairing, original-language comprehension, empty pairing, F1–F4, LF and PR. Both directions of `targetTheory_iff` check the expanded axiom templates against these fields. LF specifies every member of its graph by a biconditional. PR requires the representing set to be an object, the incidence relation to be a set with exact pair support, and a unique representative for each set-subset. The proof in `Transfer.lean` builds these objects from the same presentation. `full_axioms_from_shift` supplies that presentation's base axioms and comprehension.
+
+## S3 — Schema completeness
+
+**Pass.** `ShiftData.formula_correct` is structural in the entire frozen formula grammar, including arbitrary quantifier nesting, and `ShiftData.comprehension` accepts arbitrary valuations and comprehension variables. `finite_certificate` restricts an arbitrary stratification assignment to the finitely many indices needed for a formula, and each finite certificate itself supplies a valid full assignment through `finiteTy`. `eval_instanceAt` and `P.eval_close` connect the certificates to the parameter-universal comprehension sentences. For ZFC, `ZFCode.IsAxiom.sep` and `.repl` range over every pure membership formula, with distinct input and output names for Replacement. `eval_inst1` and `eval_inst2` use injective renaming into high indices to avoid capture by the schema templates. `ZFCode.models_of_axioms` and its converse establish both semantic directions.
+
+## S4 — Same-model integrity
+
+**Pass.** `combined_compactness` jointly enforces the marker, carrier closure, chain and shift requirements. `exists_closed_shift_hull` yields one elementary Skolem hull with full ZFC and all these requirements. In `exists_shift_frame`, the same hull supplies the automorphism, the internal omega, a marker distinct from every external numeral, and the closed carriers. `ZFCConcrete.Data` and `ShiftFrame` are indexed by one membership relation and use the same `d.El`, signature, cutoff and presentation. The external cut uses the union of the standard stages of the internal powerset iteration. The overspill argument and internal Separation use the same source model. `relative_model_consistency_proof` discharges the construction from `HasZFCModel` and passes the resulting data directly to `target_from_presentation`.
+
+## S5 — Categorical fidelity
+
+**Pass.** `Expansion.morphism` requires object endpoints and a set graph with exact coded support, totality and single-valued edges. `category_operations` constructs unique graph identities and composites, and `CategoryLaws.lean` proves the two unit laws and associativity for those graph sets. `GraphCalculus.lean`, `Products.lean` and `Limits.lean` give terminal objects, binary products and equalizers with their universal properties. `Exponentials.lean` checks evaluation and the full uniqueness property for transposes from arbitrary product cones. `Classifier.lean` verifies the characteristic morphism and pullback property for arbitrary monics. The empty and singleton objects give nondegeneracy. `no_dominating_object` uses the PR incidence relation to diagonalize against a monic into any given object. The frozen model goal also excludes sets of all domain elements and all empty domain elements.
+
+## S6 — Dependencies and independent checks
+
+**Pass in the recorded Cloud execution mode.** The ten current fixture hashes were checked. Nine match the upload byte for byte, including the challenge, Comparator configuration, and all endpoint goal files. The original tenth file, `DeductiveSpec.lean`, used field notation on unresolved abbreviations in two tableau rule declarations. Both occurrences of `g.fresh k` were replaced with `Context.fresh g k`. The original source and hash manifest are retained in `v08-fixtures`. The rule premises, theorem statements and allowed axioms are the same.
+
+The solution source passes the placeholder and challenge-import scan. Native Lean 4.36.0 builds the library and solution and re-elaborates both with trust level zero. `logs/endpoint-axioms.txt` records the allowed dependency set for each endpoint. Comparator checks the exact three challenge targets. See `FIVE_LOCKS.md` for the execution mode and individual checker results.
+
+## S7 — Syntactic consistency bridge
+
+**Pass.** `Consistent` in `DeductiveSpec.lean` forbids a finite `Refute` derivation from any finite context drawn from the theory. Its rules are finite equality derivations with pair congruence, signed logical rules, weakening, cut and fresh parameter rules. `Refute.sound` proves soundness by induction, using evaluation invariance under updates to unused parameters for the two eigenparameter rules. The saturation proof keeps each finite extension consistent, decides formulas, adds counterexample witnesses to negative universals and names terms. The quotient of parameter names uses provable equality. `Henkin.truth` establishes the truth lemma for the full expanded syntax, and `model_of_con` derives a small model for closed, parameter-free theories. The two equivalences `conZFC_iff_hasModel` and `conTarget_iff_hasAxiomsModel` check the resulting calculus against both semantic specifications. `relative_syntactic_consistency` uses completeness, the relative model theorem and soundness, in that order. Its only premise is `Deductive.ConZFC`. The result is stated in Lean's metatheory, with no internal arithmetization claim.

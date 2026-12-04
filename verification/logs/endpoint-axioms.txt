@@ -1,0 +1,4 @@
+'NFUTopos.relative_model_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.topos_from_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.relative_syntactic_consistency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NFUTopos.Formula.freshen_even' depends on axioms: [propext, Classical.choice, Quot.sound]

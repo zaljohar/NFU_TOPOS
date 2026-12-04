@@ -1,0 +1,3 @@
+BLOCKED: missing final proof declarations: relative_model_consistency, relative_syntactic_consistency
+BLOCKED: missing frozen Comparator targets: relative_syntactic_consistency
+endpoint_exit=3

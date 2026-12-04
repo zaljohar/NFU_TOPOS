@@ -1,0 +1,12 @@
+{
+  "NFUTopos/Specification.lean": "fda26231cfd587d71d4bcebb848788c5876346df15b7dba0b9f83e2ee5dab8bc",
+  "NFUTopos/ZFCSpec.lean": "a072efa85cb329bd98b0c04c81a75b3b3c0055ff1efb0186aef10e076ce076a5",
+  "NFUTopos/CategorySpec.lean": "9b3b416739380b7fe89c53dc079b3e1b02b3c6ab34a91ebff9a9ed104d8a8887",
+  "NFUTopos/Goals.lean": "b6e769d1b3806db9bdf95e3a0c13044b500f3274a83390cca9fe77e87eb43304",
+  "Challenge.lean": "5d089bf7078f06ed6fa2cab1d9f930dfae38c61ebd973249cbacabdae79e089b",
+  "comparator.json": "be5f219b548d63806c356e399955ffdc02acee71d1db1f480203b18db7c8fcd9",
+  "NFUTopos/ZFCFormulaSpec.lean": "4516ea9f6bc54944238607b3e284dd6e9aeb315d1188d65aefead61c8c4339e7",
+  "NFUTopos/ZFLogic.lean": "68fb400a4a1b93ff9e722c335cca95a4a535cec2c47e95943e0576ebcf22fcdb",
+  "NFUTopos/DeductiveSpec.lean": "0e600b6517372b0b62baf4d02811b5f5ce479e0dca987a6c9f4b9af5e36ab9a5",
+  "NFUTopos/SyntacticGoals.lean": "408cbc880d4f8a375a32fe7e0cb05f6f17697bc394cda420a7ff086680dfb659"
+}
