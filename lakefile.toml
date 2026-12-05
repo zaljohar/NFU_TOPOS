@@ -1,17 +1,19 @@
-name = "nfu_f_topos"
-version = "0.8.0"
-defaultTargets = ["NFUTopos", "Solution"]
+name = "HolmesTopos"
+version = "0.1.0"
+defaultTargets = ["Holmes", "HolmesConsistencyDraft", "HolmesIntegration"]
 
 [[lean_lib]]
-name = "NFUTopos"
+name = "Holmes"
 
 [[lean_lib]]
-name = "Challenge"
-
-[[lean_lib]]
-name = "Solution"
+name = "HolmesConsistencyDraft"
 
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "v4.36.0"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "HolmesIntegration"
+srcDir = "integration"
+globs = ["MathlibFilter", "MathlibFilterV2", "MathlibContinuation", "MathlibSourceCon", "MathlibFinal"]

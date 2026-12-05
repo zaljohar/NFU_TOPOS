@@ -1,0 +1,27 @@
+import MathlibFinal
+import HolmesConsistencyDraft
+#print Holmes.Syntactic.Con
+#print Holmes.Syntactic.SourceTheory
+#print Holmes.ReferenceTargetSyntax.TargetV1Candidate
+#check Holmes.Syntactic.relative_consistency_ZC_LR
+#check Holmes.RankData.reference_finite_operations_adequate
+#print axioms Holmes.Syntactic.relative_consistency_ZC_LR
+#print axioms Holmes.RankData.reference_finite_operations_adequate
+#check Holmes.RankData.reference_reconstruction_adequate
+#check Holmes.ReferenceTargetSyntax.target_v1_sentences
+#check Holmes.Syntactic.Protected.complete
+#check Holmes.Syntactic.reconstructed_from_source_con
+#check Holmes.Syntactic.soundness
+#print axioms Holmes.RankData.reference_reconstruction_adequate
+#print axioms Holmes.ReferenceTargetSyntax.target_v1_sentences
+#check Holmes.Syntactic.reference_model_exists_ZC_LR
+#check Holmes.RankData.target_v1_semantic_adequacy
+#print axioms Holmes.Syntactic.reference_model_exists_ZC_LR
+#print axioms Holmes.RankData.target_v1_semantic_adequacy
+#check Holmes.ArbitraryReference.target_v1_semantic_adequacy
+#check Holmes.ArbitraryReference.reference_derives_iff
+#check Holmes.Syntactic.relative_consistency_ZC_LR_reference
+#print axioms Holmes.ArbitraryReference.target_v1_semantic_adequacy
+#print axioms Holmes.ArbitraryReference.reference_derives_iff
+#print axioms Holmes.Syntactic.relative_consistency_ZC_LR_reference
+#check Holmes.ArbitraryReference.reference_models_iff
