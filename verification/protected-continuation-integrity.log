@@ -1,0 +1,10 @@
+44 prior Holmes modules unchanged byte-for-byte.
+Frozen TARGET-v1.md and SHA256SUMS unchanged byte-for-byte.
+Holmes/CompletenessAssembly.lean: 42 lines; text scan and delimiter check passed.
+Holmes/ProtectedHenkin.lean: 250 lines; text scan and delimiter check passed.
+Holmes/ProtectedProofs.lean: 243 lines; text scan and delimiter check passed.
+Holmes/ProtectedSaturation.lean: 131 lines; text scan and delimiter check passed.
+Holmes/SourceConservativity.lean: 345 lines; text scan and delimiter check passed.
+integration/MathlibSourceCon.lean: 23 lines; text scan and delimiter check passed.
+1034 new Lean source lines (including optional adapter).
+No Lean parsing, compilation, kernel check, dependency check, or independent semantic verification performed.

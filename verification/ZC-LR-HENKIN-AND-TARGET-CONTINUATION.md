@@ -1,0 +1,44 @@
+# ZC + LR continuation: Henkin truth lemma and target adequacy
+
+## Status and scope
+
+This is an **UNVERIFIED source checkpoint**, not a proof certified by the Lean kernel. It continues `Holmes_Topos_ZC_LR_Syntax_Continuation_UNVERIFIED.zip`. All 35 preexisting `Holmes/*.lean` modules and `specification/TARGET-v1.md` were compared byte-for-byte with that archive and remain unchanged. The target SHA-256 was checked. Lean and Lake were not available, and GitHub could not be reached (DNS resolution failure). New declarations are therefore proposed proofs, not confirmed Lean elaborations. In particular, an empty scan for explicit proof placeholders is not a kernel check.
+
+The intended endpoint remains `Holmes.Syntactic.RequestedRelativeConsistency`, with the original Hilbert calculus, exact ZC+LR source family and candidate independent reference target. It has NOT been proved. No consistency predicate was redefined as satisfiability. No new axiom or semantic-validity proof rule has been added. The source does not gain Rank, Replacement, or stronger comprehension. The target's original Endomorphism, Kuratowski pair coding, actual ambient function graphs, and historical baseline checks are unchanged.
+
+## New modules and intended declarations
+
+| Module | Intended mathematical work |
+|---|---|
+| `LexicalAdequacy.lean` | Direct scoped-type translation `lexicalTranslate_correct`, `lexical_comprehension`, and `reference_comprehension`. Local type assignment changes at a binder. The proof does not need a global freshening theorem to realize the reference schema. The free-variable bound and universal-prefix lemma protect the fresh comprehension set name. |
+| `ReferenceGraphAdequacy.lean` | `BMapOn.bounds`, `BMapOn.edge_ext`, exact all-code `ambientOfHom_surjective`, `reference_mapOn`, `reference_hom`, `reference_injective`, and semantic identity/composition equivalences. Graph cleanliness is explicitly required so extraneous members cannot disappear under edge comparison. |
+| `ReferenceAmbientAxioms.lean` | Choice transversal restriction to the actual NFU subtype, reference Dedekind Infinity and Choice, `reference_ambient_axioms` and syntactic consistency of just the ambient NFU axiom family. |
+| `ReferenceReconstruction.lean` | `same_witness_reference_full` carries the exact edge graph of the one Endomorphism witness together with recovery and large-set witnesses. `reference_recMem` and `reference_recoveryGraph` compare the corresponding membership and graph syntax. |
+| `ProofAlgebra.lean` | Proof weakening, identity, implication composition, closed deduction (including the universal generalization step), preservation of consistency on one of the two extensions by a closed sentence or its negation, finite axiom support, and consistency of a union of an increasing consistent chain. |
+| `Lindenbaum.lean` | Explicit finite enumeration of formulas, consistency-preserving closed-sentence decisions, an increasing chain and its consistent union. The resulting set decides every closed sentence and contains all its closed theorems. This is not yet a Henkin extension. |
+| `HenkinModel.lean` | Separate even variable and odd constant names, capture-safe substitution through binders, equality quotient of constant names, and `truth_lemma`. The quotient relations are well-defined using syntactic equality congruence. Universal satisfaction is derived from the instance and counterexample laws. `models_of_certificate` constructs a model conditional on an explicit syntactic saturation certificate. |
+| `ArbitraryProducts.lean` | Joint monicity of the actual chosen product projections, exact graph-coded product isomorphism, `BproductMap_legs`, and `exponential_arbitrary_product`: the transpose equation and uniqueness for every product cone, not merely the canonical product. |
+| `ContinuationAssembly.lean` | `reconstructed_from_henkin_certificate` combines the quotient source model, existing moved-rank construction, the reference ambient axiom consistency, and the same-witness package. |
+
+`integration/MathlibContinuation.lean` is an optional, uncompiled adapter using the earlier Mathlib ultrafilter adapter. It removes the explicit filter argument from the intermediate certificate-based endpoint only. Mathlib is not pinned or added to the default build. The integration directory must be placed on the Lean search path if this adapter is compiled. The exact compatible library revision and toolchain must still be checked.
+
+## What the new assembly theorem does NOT assert
+
+`reconstructed_from_henkin_certificate` assumes `Henkin.Certificate SourceTheory` and a cofinal `TruthFilter`. It concludes a rank model with `SatisfiesNFU`, `SatisfiesETCS`, syntactic consistency of `RankData.AmbientAxiom`, and a common Endomorphism/recovered graph/large-set package. `AmbientAxiom` is strictly the ambient NFU axiom family; it omits the reconstruction/ETCS sentence. This intermediate conclusion is not `Con FrozenTargetCandidate`.
+
+`Henkin.Certificate` is not an axiom: it is a structure whose existence must be established by a future theorem. Its saturation fields are syntactic closure laws, including witness counterexamples. They do not assert that a model exists, but neither have they been obtained from `Con`. The closed-sentence Lindenbaum construction alone does not establish these laws for a language with constants. In particular one must not treat the odd free names of the parameterized formulas as universally generalizable variables during witness adjunction.
+
+## Next exact obligations
+
+1. Compile and audit the dependency chain. The original baseline logs certify only the prior checked baseline, not the 35-module input archive as a whole or the nine new modules. Repair elaboration and proof failures without weakening statements. A syntax/delimiter scan is not Lean parsing.
+2. Complete the Henkin extension for the original calculus: introduce the separate parameter calculus (constants cannot be universally generalized), prove conservative extension under even-variable renaming, the deduction theorem for closed-over-constants premises, consistency of adjoining a fresh witness for each failed universal sentence, and enumeration/fair scheduling of witnesses and decisions. Prove equality congruence, implication membership, and both quantifier clauses of `Henkin.Saturated` for the resulting theory. Derive `Nonempty (Henkin.Certificate SourceTheory)` from the original `Con SourceTheory`. Do not introduce that conclusion as an axiom, premise of the final result, or redefinition of consistency. Alternatively provide a verified translation to a complete standard calculus and use the established library result; the original Hilbert-calculus Con must be respected.
+3. Establish the first-order satisfaction bridge for the whole `ReferenceTargetSyntax.reconstructionSentence`: exact Endo, recovery graph, large sets and ETCS with the same S. The graph adequacy and product comparison lemmas are inputs to this task. In particular compare all actual ambient arrow codes and arbitrary cone witnesses; prove syntax-level identity/composition, products/equalizers, evaluation and unique transpose, classifier/pullback, generator, nondegeneracy, NNO and epi splitting. Check the remaining reconstructed finite-operations requirement of the frozen text. Independently check `FrozenTargetCandidate` against `TARGET-v1.md`; neither the hash nor the new source proves semantic equivalence.
+4. Discharge the filter via the optional Mathlib adapter or an independently proved ultrafilter existence theorem, with compatible toolchain and dependency pin. Compile and check source adequacy, the weak rank-history proof, Ramsey, Skolemization, compactness and the earlier model-construction draft. The assembly endpoint must not retain external rank-model assumptions.
+5. Use actual satisfaction of the full target, not merely `AmbientAxiom`, and the syntactic soundness theorem to conclude `RequestedRelativeConsistency`. No certificate, model, filter, rank, or categorical hypothesis may remain in the final theorem type. Then independently compare the exact reference statement, run the five locks and seven semantic audits, inspect axiom dependencies, and perform kernel replay. The MAC+Rank reduction remains separate.
+
+## Static integrity checks
+
+- All 35 previous Holmes proof modules compared byte-for-byte with the preceding ZIP: unchanged.
+- Frozen target SHA-256: passed; byte comparison: identical.
+- Nine new core Lean modules (1,236 lines at initial scan), plus the optional integration adapter. Balanced delimiters in the nine modules under a simple comment/string-stripping scan. No explicit `sorry` or `admit` found in the new proof bodies.
+- No new Lean compilation, kernel replay, independent comparator, five-lock or seven-audit run. This source is not ready for a verification-only handover.

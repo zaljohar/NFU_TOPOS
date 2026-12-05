@@ -1,0 +1,6 @@
+Export lines: 191513
+Export SHA-256: 160d262416d964fe117b568fbb160b78a4b75b1e7e6912b59dc19e726f9d7da3
+Lean default kernel accepts the solution
+Checked 2103 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]

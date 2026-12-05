@@ -1,0 +1,257 @@
+'Holmes.RankData.In' does not depend on any axioms
+'Holmes.RankData.lower' does not depend on any axioms
+'Holmes.RankData.BSet' does not depend on any axioms
+'Holmes.RankData.Bmem' does not depend on any axioms
+'Holmes.RankData.H' does not depend on any axioms
+'Holmes.RankData.j_inj' does not depend on any axioms
+'Holmes.RankData.into_lower' does not depend on any axioms
+'Holmes.RankData.j_in' does not depend on any axioms
+'Holmes.RankData.bset_in' does not depend on any axioms
+'Holmes.RankData.bmem_in' does not depend on any axioms
+'Holmes.RankData.rep_set' does not depend on any axioms
+'Holmes.RankData.rep_mem' does not depend on any axioms
+'Holmes.RankData.recover' does not depend on any axioms
+'Holmes.RankData.bset_preimage' does not depend on any axioms
+'Holmes.RankData.b_ext' depends on axioms: [propext]
+'Holmes.RankData.j_upair' depends on axioms: [propext]
+'Holmes.RankData.j_pair' depends on axioms: [propext]
+'Holmes.RankData.Bupair' does not depend on any axioms
+'Holmes.RankData.Bsingle' does not depend on any axioms
+'Holmes.RankData.Bpair' does not depend on any axioms
+'Holmes.RankData.b_upair_spec' does not depend on any axioms
+'Holmes.RankData.bpair_eq' depends on axioms: [propext]
+'Holmes.RankData.pair_in' does not depend on any axioms
+'Holmes.RankData.encode' does not depend on any axioms
+'Holmes.RankData.decode' does not depend on any axioms
+'Holmes.RankData.BEdge' does not depend on any axioms
+'Holmes.RankData.decode_encode' depends on axioms: [propext]
+'Holmes.RankData.encode_decode' depends on axioms: [propext]
+'Holmes.RankData.j_subset_rank' does not depend on any axioms
+'Holmes.RankData.encode_set' does not depend on any axioms
+'Holmes.RankData.graph_rep' depends on axioms: [propext]
+'Holmes.RankData.map_encode' depends on axioms: [propext]
+'Holmes.RankData.decode_edge' depends on axioms: [propext]
+'Holmes.RankData.map_decode' depends on axioms: [propext]
+'Holmes.RankData.subset_saturation' does not depend on any axioms
+'Holmes.RankData.V' does not depend on any axioms
+'Holmes.RankData.O' does not depend on any axioms
+'Holmes.RankData.allSets' does not depend on any axioms
+'Holmes.RankData.V_spec' does not depend on any axioms
+'Holmes.RankData.O_obj' does not depend on any axioms
+'Holmes.RankData.O_spec' depends on axioms: [propext]
+'Holmes.RankData.O_self' depends on axioms: [propext]
+'Holmes.RankData.allSets_spec' does not depend on any axioms
+'Holmes.RankData.allSets_obj' does not depend on any axioms
+'Holmes.RankData.every_set_of_sets' does not depend on any axioms
+'Holmes.RankData.all_singletons' does not depend on any axioms
+'Holmes.RankData.V_not_obj' does not depend on any axioms
+'Holmes.RankData.union_O' depends on axioms: [propext]
+'Holmes.RankData.endomorphism' depends on axioms: [propext]
+'Holmes.RankData.endomorphism_graph_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bpair_inj' depends on axioms: [propext]
+'Holmes.RankData.endomorphism_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.endomorphism_axiom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.union_O_not_closed' depends on axioms: [propext]
+'Holmes.RankData.recovered_membership_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.bounds' depends on axioms: [propext]
+'Holmes.Recovered.map_of_spec' depends on axioms: [propext]
+'Holmes.Recovered.map_ext' does not depend on any axioms
+'Holmes.Recovered.identity_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.composition_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.ext' does not depend on any axioms
+'Holmes.Recovered.id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.id_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.comp_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.id_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.comp_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.Terminal' does not depend on any axioms
+'Holmes.Recovered.Initial' does not depend on any axioms
+'Holmes.Recovered.constant_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.initial' depends on axioms: [propext]
+'Holmes.Recovered.FunPred' does not depend on any axioms
+'Holmes.Recovered.functionalF' does not depend on any axioms
+'Holmes.Recovered.functional_eval' depends on axioms: [propext, Quot.sound]
+'Holmes.Recovered.exponential_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.exp_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.evaluation_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.curry_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.curry_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.Product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.projections_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.pairing_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.product_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.Equalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.equalizer_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Val' does not depend on any axioms
+'Holmes.put' does not depend on any axioms
+'Holmes.Term.eval' does not depend on any axioms
+'Holmes.Formula.eval' does not depend on any axioms
+'Holmes.v' does not depend on any axioms
+'Holmes.k' does not depend on any axioms
+'Holmes.pairT' does not depend on any axioms
+'Holmes.edgeF' does not depend on any axioms
+'Holmes.Recovered.pair' does not depend on any axioms
+'Holmes.Recovered.single' does not depend on any axioms
+'Holmes.Recovered.mem_single' depends on axioms: [propext]
+'Holmes.Recovered.pair_inj' depends on axioms: [propext]
+'Holmes.Recovered.Spec' does not depend on any axioms
+'Holmes.Recovered.separate' depends on axioms: [propext]
+'Holmes.Recovered.product_exists' depends on axioms: [propext, Quot.sound]
+'Holmes.Recovered.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.prod_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.mem_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.Edge' does not depend on any axioms
+'Holmes.Recovered.GSpec' does not depend on any axioms
+'Holmes.Recovered.edge_spec' depends on axioms: [propext]
+'Holmes.Recovered.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.Recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.internal_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.peano_of_dedekind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.Sub' does not depend on any axioms
+'Holmes.Recovered.power_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.power_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.Inj' does not depend on any axioms
+'Holmes.Recovered.Surj' does not depend on any axioms
+'Holmes.Recovered.Mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.Epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.mono_iff_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.mono_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.falseVal' does not depend on any axioms
+'Holmes.Recovered.trueVal' does not depend on any axioms
+'Holmes.Recovered.omega2' does not depend on any axioms
+'Holmes.Recovered.truth_ne' depends on axioms: [propext]
+'Holmes.Recovered.characteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.classifier_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.epi_iff_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.section_of_minimal_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.prod_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.graph_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.exp_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.RankObj' does not depend on any axioms
+'Holmes.RankData.BObj' does not depend on any axioms
+'Holmes.RankData.toB' does not depend on any axioms
+'Holmes.RankData.fromB' does not depend on any axioms
+'Holmes.RankData.from_to' does not depend on any axioms
+'Holmes.RankData.to_from' does not depend on any axioms
+'Holmes.RankData.toBHom' depends on axioms: [propext]
+'Holmes.RankData.fromBHom' depends on axioms: [propext]
+'Holmes.RankData.from_to_hom' depends on axioms: [propext]
+'Holmes.RankData.BHom.ext' does not depend on any axioms
+'Holmes.RankData.to_from_hom' depends on axioms: [propext]
+'Holmes.RankData.toBHom_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bidentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bcompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bidentity_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bcompose_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.finite_power_exponential_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.fromBHom_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.fromBHom_inj' depends on axioms: [propext]
+'Holmes.RankData.BIsEpi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bepi_iff_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.InternalWellOrders' does not depend on any axioms
+'Holmes.RankData.Bchoice_of_wellOrdering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Brecursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.one' does not depend on any axioms
+'Holmes.RankData.Bterminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.BwellPointed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bnondegenerate' depends on axioms: [propext]
+'Holmes.RankData.Bpeano_of_dedekind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.equalizer_subset_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bidentity_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bcomp_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bcomp_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bequalizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.BNNO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bnno_of_peano' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bnno_of_dedekind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bprod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bproduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.pairMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.pairMap_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.productMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.productMap_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.IsExponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.exponential_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bexp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.BproductMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.fromBHom_productMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.BIsExponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bexponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.truthValues' does not depend on any axioms
+'Holmes.RankData.BIsMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Binj_of_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.BTruthPullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bclassifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.SatisfiesETCS' does not depend on any axioms
+'Holmes.RankData.etcs_of_infinity_and_wellOrdering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.leftProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.rightProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.pairMap_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Recovered.productMap_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.Bempty' does not depend on any axioms
+'Holmes.RankData.Binitial' depends on axioms: [propext]
+'Holmes.RankData.SourceDedekindInfinity' does not depend on any axioms
+'Holmes.RankData.etcs_of_source_infinity_and_wellOrdering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.sourceInfinity_of_inductiveSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Stratified.erase' does not depend on any axioms
+'Holmes.NFUFormula.HasStratification' does not depend on any axioms
+'Holmes.RankData.down' does not depend on any axioms
+'Holmes.RankData.down_preserves' depends on axioms: [propext]
+'Holmes.RankData.down_eq' depends on axioms: [propext]
+'Holmes.RankData.down_surjective' does not depend on any axioms
+'Holmes.RankData.encodeVal' does not depend on any axioms
+'Holmes.RankData.encodeVal_put' depends on axioms: [propext, Quot.sound]
+'Holmes.RankData.stratEval' does not depend on any axioms
+'Holmes.RankData.translate' does not depend on any axioms
+'Holmes.RankData.translate_bounded' does not depend on any axioms
+'Holmes.RankData.translate_correct' depends on axioms: [propext, Quot.sound]
+'Holmes.RankData.stratified_comprehension_of_boundedSeparation' depends on axioms: [propext, Quot.sound]
+'Holmes.RankData.stratified_comprehension' depends on axioms: [propext, Quot.sound]
+'Holmes.RankData.nfuEval' does not depend on any axioms
+'Holmes.RankData.eval_erase' does not depend on any axioms
+'Holmes.RankData.nfu_comprehension' depends on axioms: [propext, Quot.sound]
+'Holmes.RankData.nfu_weak_extensionality' depends on axioms: [propext]
+'Holmes.RankData.nfu_membership_implies_sethood' does not depend on any axioms
+'Holmes.RankData.EndomorphismWitness' does not depend on any axioms
+'Holmes.RankData.endomorphism_axiom_with_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.reconstruction_via_endomorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.HasChoiceSets' does not depend on any axioms
+'Holmes.RankData.nfu_choice_sets' does not depend on any axioms
+'Holmes.RankData.NFUDedekindInfinity' does not depend on any axioms
+'Holmes.RankData.nfu_infinity_of_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.SatisfiesNFU' does not depend on any axioms
+'Holmes.RankData.nfu_from_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.reconstructed_model_from_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.HullTerm.rename' does not depend on any axioms
+'Holmes.ModelTheory.HullTerm.eval' does not depend on any axioms
+'Holmes.ModelTheory.HullTerm.eval_rename' depends on axioms: [Quot.sound]
+'Holmes.ModelTheory.HullTerm.Above' does not depend on any axioms
+'Holmes.ModelTheory.HullTerm.above_mono' depends on axioms: [propext]
+'Holmes.ModelTheory.HullTerm.exists_common_lower' depends on axioms: [propext, Quot.sound]
+'Holmes.ModelTheory.HullTerm.exists_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.HullTerm.reindex' depends on axioms: [propext, Quot.sound]
+'Holmes.ModelTheory.shiftEval' does not depend on any axioms
+'Holmes.ModelTheory.shift_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.named' depends on axioms: [propext]
+'Holmes.ModelTheory.hullShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.hullShift_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.hullShift_named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.hullShift_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.hullShift_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.hullShift_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.hullShift_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.movedRankOfIndiscernibles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.reconstructed_model_from_indiscernibles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Term.map' does not depend on any axioms
+'Holmes.Formula.map' does not depend on any axioms
+'Holmes.ModelTheory.map_put' depends on axioms: [propext, Quot.sound]
+'Holmes.ModelTheory.term_eval_map' depends on axioms: [propext]
+'Holmes.ModelTheory.HasExistentialWitnesses' does not depend on any axioms
+'Holmes.ModelTheory.elementary_of_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.hullOperation' depends on axioms: [Classical.choice, Quot.sound]
+'Holmes.ModelTheory.hullShift_operation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ModelTheory.termHull_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]

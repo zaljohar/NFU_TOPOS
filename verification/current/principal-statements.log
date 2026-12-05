@@ -1,0 +1,79 @@
+def Holmes.Syntactic.Con : (Holmes.Syntactic.F → Prop) → Prop :=
+fun T => ¬Holmes.Syntactic.Derives T Holmes.NFUFormula.bot
+@[reducible] def Holmes.Syntactic.SourceTheory : Holmes.ModelTheory.ZCSourceSyntax.Relational.F → Prop :=
+Holmes.ModelTheory.ZCSourceSyntax.Relational.PureZCLR
+inductive Holmes.ReferenceTargetSyntax.TargetV1Candidate : Holmes.NFUFormula → Prop
+number of parameters: 0
+constructors:
+Holmes.ReferenceTargetSyntax.TargetV1Candidate.ext : Holmes.ReferenceTargetSyntax.TargetV1Candidate
+  Holmes.ReferenceTargetSyntax.extensionality
+Holmes.ReferenceTargetSyntax.TargetV1Candidate.sethood : Holmes.ReferenceTargetSyntax.TargetV1Candidate
+  Holmes.ReferenceTargetSyntax.membershipSethood
+Holmes.ReferenceTargetSyntax.TargetV1Candidate.infinity : Holmes.ReferenceTargetSyntax.TargetV1Candidate
+  Holmes.ReferenceTargetSyntax.infinity
+Holmes.ReferenceTargetSyntax.TargetV1Candidate.choice : Holmes.ReferenceTargetSyntax.TargetV1Candidate
+  Holmes.ReferenceTargetSyntax.choice
+Holmes.ReferenceTargetSyntax.TargetV1Candidate.comprehension : ∀ (φ : Holmes.NFUFormula),
+  (∃ τ, Holmes.ReferenceTargetSyntax.LexStrat τ φ) →
+    Holmes.ReferenceTargetSyntax.TargetV1Candidate (Holmes.ReferenceTargetSyntax.comprehension φ)
+Holmes.ReferenceTargetSyntax.TargetV1Candidate.reconstruction : Holmes.ReferenceTargetSyntax.TargetV1Candidate
+  Holmes.ReferenceTargetSyntax.reconstructionWithFiniteOps
+Holmes.Syntactic.relative_consistency_ZC_LR :
+  Holmes.Syntactic.Con Holmes.Syntactic.SourceTheory →
+    Holmes.Syntactic.Con Holmes.ReferenceTargetSyntax.TargetV1Candidate
+Holmes.RankData.reference_finite_operations_adequate.{u} {U : Type u} (D : Holmes.RankData U) (ρ : Holmes.Val D.A)
+  (s n : ℕ) (fresh : s < n) :
+  D.RefEval ρ (Holmes.ReferenceTargetSyntax.RFiniteOps s n) ↔
+    Holmes.IndependentReference.FiniteOperations (D.ARec (ρ s))
+'Holmes.Syntactic.relative_consistency_ZC_LR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.reference_finite_operations_adequate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Holmes.RankData.reference_reconstruction_adequate.{u} {U : Type u} (D : Holmes.RankData U) (ρ : Holmes.Val D.A) :
+  D.RefEval ρ Holmes.ReferenceTargetSyntax.reconstructionWithFiniteOps ↔ D.ReconstructionReference
+Holmes.ReferenceTargetSyntax.target_v1_sentences {φ : Holmes.NFUFormula}
+  (h : Holmes.ReferenceTargetSyntax.TargetV1Candidate φ) : Holmes.Syntactic.Closed φ
+Holmes.Syntactic.Protected.complete {T : Holmes.Syntactic.F → Prop} (h : Holmes.Syntactic.Con T) :
+  ∃ U point E S, Holmes.Syntactic.Models E S T
+Holmes.Syntactic.reconstructed_from_source_con (hc : Holmes.Syntactic.Con Holmes.Syntactic.SourceTheory)
+  (Flt : Holmes.ModelTheory.TruthFilter (List (Holmes.ModelTheory.Demand Holmes.ModelTheory.SkolemSymbol)))
+  (tails : ∀ (d : Holmes.ModelTheory.Demand Holmes.ModelTheory.SkolemSymbol), Flt.large fun ds => d ∈ ds) :
+  ∃ W D,
+    Holmes.ModelTheory.LimitRankSyntax.Holds D.M D.rank ∧
+      D.SatisfiesNFU ∧
+        D.SatisfiesETCS ∧
+          Holmes.Syntactic.Con Holmes.RankData.AmbientAxiom ∧
+            ∃ I S r,
+              D.EndomorphismWitness I S ∧
+                (∀ (u y : W), D.BEdge S u y ↔ ∃ x, D.In x ∧ u = D.Bsingle x ∧ y = D.j x) ∧
+                  D.BSet r ∧
+                    (∀ (z : W),
+                        D.Bmem z r ↔
+                          ∃ x y,
+                            D.In x ∧
+                              D.In y ∧ (∃ image, D.BEdge S (D.Bsingle y) image ∧ D.Bmem x image) ∧ z = D.Bpair x y) ∧
+                      D.ReferenceLargeSets S D.O D.allSets D.V
+Holmes.Syntactic.soundness.{u} {U : Type u} (E : U → U → Prop) (S : U → Prop) {T : Holmes.Syntactic.F → Prop}
+  (hM : Holmes.Syntactic.Models E S T) {p : Holmes.Syntactic.F} (d : Holmes.Syntactic.Derives T p) (ρ : Holmes.Val U) :
+  Holmes.ModelTheory.ZCSourceSyntax.Relational.eval E S ρ p
+'Holmes.RankData.reference_reconstruction_adequate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ReferenceTargetSyntax.target_v1_sentences' depends on axioms: [propext, Classical.choice, Quot.sound]
+Holmes.Syntactic.reference_model_exists_ZC_LR (hc : Holmes.Syntactic.Con Holmes.Syntactic.SourceTheory) :
+  ∃ W D, Holmes.ModelTheory.LimitRankSyntax.Holds D.M D.rank ∧ D.AmbientReference ∧ D.ReconstructionReference
+Holmes.RankData.target_v1_semantic_adequacy.{u} {U : Type u} (D : Holmes.RankData U) :
+  Holmes.Syntactic.Models D.ambientMember D.ambientSet Holmes.ReferenceTargetSyntax.TargetV1Candidate ↔
+    D.AmbientReference ∧ D.ReconstructionReference
+'Holmes.Syntactic.reference_model_exists_ZC_LR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.RankData.target_v1_semantic_adequacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Holmes.ArbitraryReference.target_v1_semantic_adequacy.{u} {U : Type u} (E : U → U → Prop) (S : U → Prop) (point : U) :
+  Holmes.Syntactic.Models E S Holmes.ReferenceTargetSyntax.TargetV1Candidate ↔
+    Holmes.ArbitraryReference.AmbientReference E S ∧ Holmes.ArbitraryReference.ReconstructionReference E S
+Holmes.ArbitraryReference.reference_derives_iff (p : Holmes.NFUFormula) :
+  Holmes.Syntactic.Derives Holmes.ArbitraryReference.ReferenceTheory p ↔
+    Holmes.Syntactic.Derives Holmes.ReferenceTargetSyntax.TargetV1Candidate p
+Holmes.Syntactic.relative_consistency_ZC_LR_reference :
+  Holmes.Syntactic.Con Holmes.Syntactic.SourceTheory → Holmes.Syntactic.Con Holmes.ArbitraryReference.ReferenceTheory
+'Holmes.ArbitraryReference.target_v1_semantic_adequacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.ArbitraryReference.reference_derives_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holmes.Syntactic.relative_consistency_ZC_LR_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+Holmes.ArbitraryReference.reference_models_iff.{u} {U : Type u} (E : U → U → Prop) (S : U → Prop) :
+  Holmes.Syntactic.Models E S Holmes.ArbitraryReference.ReferenceTheory ↔
+    Holmes.Syntactic.Models E S Holmes.ReferenceTargetSyntax.TargetV1Candidate

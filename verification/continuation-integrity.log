@@ -1,0 +1,7 @@
+SourceAdequacy 368 lines; no explicit placeholder or axiom token
+PureSource 336 lines; no explicit placeholder or axiom token
+ReferenceTargetSyntax 210 lines; no explicit placeholder or axiom token
+SyntacticConsistency 189 lines; no explicit placeholder or axiom token
+ReferenceAtomicAdequacy 150 lines; no explicit placeholder or axiom token
+All previous Holmes modules and frozen target are byte-for-byte unchanged.
+No kernel checks performed.

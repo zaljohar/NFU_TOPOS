@@ -1,0 +1,8 @@
+Frozen target byte-identical to previous verified repository.
+Changed FinalAudit.lean
+Added Holmes/ArbitraryReference.lean
+Changed HolmesConsistencyDraft.lean
+Changed README.md
+Changed integration/MathlibFinal.lean
+Changed scripts/verify-final.sh
+Changed verification/CURRENT.md

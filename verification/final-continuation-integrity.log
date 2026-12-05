@@ -1,0 +1,12 @@
+Preserved 49 earlier Holmes Lean modules byte-for-byte.
+Frozen target unchanged.
+Holmes/ExactTargetV1.lean: 96 lines; balanced ASCII delimiters; no explicit proof-placeholder or axiom declaration tokens.
+Holmes/RecoveredFiniteOperations.lean: 253 lines; balanced ASCII delimiters; no explicit proof-placeholder or axiom declaration tokens.
+Holmes/ReferenceCategoryPredicates.lean: 233 lines; balanced ASCII delimiters; no explicit proof-placeholder or axiom declaration tokens.
+Holmes/ReferenceCategoryTransfer.lean: 280 lines; balanced ASCII delimiters; no explicit proof-placeholder or axiom declaration tokens.
+Holmes/ReferenceReconstructionTransfer.lean: 133 lines; balanced ASCII delimiters; no explicit proof-placeholder or axiom declaration tokens.
+Holmes/ReferenceRelations.lean: 166 lines; balanced ASCII delimiters; no explicit proof-placeholder or axiom declaration tokens.
+integration/MathlibFilterV2.lean: 56 lines; balanced ASCII delimiters; no explicit proof-placeholder or axiom declaration tokens.
+integration/MathlibFinal.lean: 17 lines; balanced ASCII delimiters; no explicit proof-placeholder or axiom declaration tokens.
+8 new Lean files, 1234 lines total.
+No Lean or Lake available. No compilation, elaboration, kernel, independent statement comparison or semantic audit performed.
