@@ -47,3 +47,17 @@ with both the Lean kernel and Nanoda.
 
 Source for the original Endomorphism axiom and Kuratowski graph construction  
 https://randall-holmes.github.io/Papers/preserves4.pdf
+
+## CI driver for this Holmes branch
+
+Run `bash scripts/five-lock.sh` after fetching the pinned dependencies.
+This invokes the Holmes-specific `verify-final.sh`, rather than the old
+NFUTopos/Solution Comparator configuration retained from the other project.
+Fresh CI evidence goes to `verification/ci-holmes/`. The recorded evidence
+in `verification/current/` is not replaced by this driver.
+
+This driver checks the Holmes source and specification manifest, builds all
+three Holmes Lake libraries, checks both relative-consistency endpoint types,
+audits axioms, and replays the exported declarations with Lean and Nanoda.
+It does not claim execution of the five-backend legacy Comparator suite or
+an independent new human semantic review. See `verification/CI-REPAIR.md`.

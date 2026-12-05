@@ -1,0 +1,9 @@
+{
+  "specification/TARGET-v1.md": "8bccec72930be28058c6cda3ce9942ce8a74c49b19d36851762ce72ab50e6706",
+  "specification/SHA256SUMS": "ce08fde49c8bcf99105d9865e4776b05edf044ac6082b58604c53074e768d82b",
+  "specification/SOURCE-ZC-LR-v2.md": "9af56b6d9f03601a081c8d0273477c8ac8d9cc5d33c42e296bcffa607f37c5a5",
+  "specification/SOURCE-ZC-RANK-LR-v1.md": "5b0c186b149ed2e877c4f05b9ec2b7f3648bb699b8b0f294b00fa3c3a5a29a49",
+  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "lakefile.toml": "067305450476d8c6e9f013ff4bb316eb982e58f33988a7938fa2c7677168ee30",
+  "lake-manifest.json": "69e46573ac38504197369f7ae540cf48e62b9bb1efdd9fd9ea4850ab87e4998b"
+}
