@@ -1,0 +1,290 @@
+diff --git a/.github/workflows/verify.yml b/.github/workflows/verify.yml
+index 9223f819467313c57d45098a242b527ea5b0bb87..4f21f3d0d1fec7cef85603d61186ed3e9930528c 100644
+--- a/.github/workflows/verify.yml
++++ b/.github/workflows/verify.yml
+@@ -14,15 +14,16 @@ jobs:
+           curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+           "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+-      - name: Fetch declared Mathlib release
++      - name: Fetch pinned Mathlib cache
+         run: |
+-          lake update
+-          lake exe cache get
+-      - name: Run native and independent checker suite
++          python3 scripts/check-source.py
++          lake exe cache get Mathlib.Order.Filter.Ultrafilter.Defs
++      - name: Run Holmes native and independent checker suite
+         run: bash scripts/five-lock.sh
+       - name: Preserve logs (including failed runs)
+         if: always()
+         uses: actions/upload-artifact@v4
+         with:
+           name: verification-logs
+-          path: verification/
++          path: verification/ci-holmes/
++          if-no-files-found: warn
+diff --git a/HolmesEndpointAudit.lean b/HolmesEndpointAudit.lean
+new file mode 100644
+index 0000000000000000000000000000000000000000..1c777f1f1fda1a3eacb9e1cfb4a13dd1070ff580
+--- /dev/null
++++ b/HolmesEndpointAudit.lean
+@@ -0,0 +1,13 @@
++import MathlibFinal
++
++/-! Explicit endpoint type checks for the Holmes project. These are not an
++    independent formalization of the frozen English specification. -/
++#check (Holmes.Syntactic.relative_consistency_ZC_LR :
++  Holmes.Syntactic.Con Holmes.Syntactic.SourceTheory →
++  Holmes.Syntactic.Con Holmes.ReferenceTargetSyntax.TargetV1Candidate)
++#check (Holmes.Syntactic.relative_consistency_ZC_LR_reference :
++  Holmes.Syntactic.Con Holmes.Syntactic.SourceTheory →
++  Holmes.Syntactic.Con Holmes.ArbitraryReference.ReferenceTheory)
++#check Holmes.ArbitraryReference.reference_derives_iff
++#check Holmes.ArbitraryReference.reference_models_iff
++#check Holmes.ArbitraryReference.target_v1_semantic_adequacy
+diff --git a/README.md b/README.md
+index 52b2ba52ec5e1a5da69acb612dd715c1dea360a1..82a02ff601b29647d05f6c15a1774eeec5630d19 100644
+--- a/README.md
++++ b/README.md
+@@ -47,3 +47,17 @@ with both the Lean kernel and Nanoda.
+ 
+ Source for the original Endomorphism axiom and Kuratowski graph construction  
+ https://randall-holmes.github.io/Papers/preserves4.pdf
++
++## CI driver for this Holmes branch
++
++Run `bash scripts/five-lock.sh` after fetching the pinned dependencies.
++This invokes the Holmes-specific `verify-final.sh`, rather than the old
++NFUTopos/Solution Comparator configuration retained from the other project.
++Fresh CI evidence goes to `verification/ci-holmes/`. The recorded evidence
++in `verification/current/` is not replaced by this driver.
++
++This driver checks the Holmes source and specification manifest, builds all
++three Holmes Lake libraries, checks both relative-consistency endpoint types,
++audits axioms, and replays the exported declarations with Lean and Nanoda.
++It does not claim execution of the five-backend legacy Comparator suite or
++an independent new human semantic review. See `verification/CI-REPAIR.md`.
+diff --git a/scripts/check-endpoints.py b/scripts/check-endpoints.py
+index ffa74040cce7686e69e16393be9286143e5d620b..dc27a3c1a0f26c2ecaf7bee93617c457da88a3ae 100644
+--- a/scripts/check-endpoints.py
++++ b/scripts/check-endpoints.py
+@@ -1,15 +1,9 @@
+ #!/usr/bin/env python3
+-"""Do not allow a conditional model lemma to count as the final theorem."""
++"""Static Holmes endpoint preflight; actual types are checked by Lean."""
+ from pathlib import Path
+-import re, json, sys
+-r=Path(__file__).resolve().parents[1]
+-s=(r/'Solution.lean').read_text()
+-required=['relative_model_consistency','topos_from_axioms','relative_syntactic_consistency']
+-missing=[n for n in required if not re.search(r'\btheorem\s+'+n+r'\b',s)]
+-cfg=json.loads((r/'comparator.json').read_text())
+-missing_targets=[n for n in required if 'NFUTopos.'+n not in cfg['theorem_names']]
+-if missing or missing_targets:
+-    print('BLOCKED: missing final proof declarations:', ', '.join(missing), file=sys.stderr)
+-    print('BLOCKED: missing frozen Comparator targets:', ', '.join(missing_targets), file=sys.stderr)
+-    sys.exit(3)
+-print('Endpoint names present; this is not a proof check.')
++import re
++r = Path(__file__).resolve().parents[1]
++for name in ('relative_consistency_ZC_LR', 'relative_consistency_ZC_LR_reference'):
++    assert re.search(r'\btheorem\s+' + name + r'\b', (r/'integration/MathlibFinal.lean').read_text()), name
++    assert 'Holmes.Syntactic.' + name in (r/'HolmesEndpointAudit.lean').read_text(), name
++print('Holmes endpoint names present; actual types require Lean.')
+diff --git a/scripts/check-source.py b/scripts/check-source.py
+index 741d68e70e22abb113f9312e61e83e043429cb3d..6a1b6838b12748f6bc47dcc1b34e6727fcfebf84 100644
+--- a/scripts/check-source.py
++++ b/scripts/check-source.py
+@@ -3,13 +3,14 @@
+ from pathlib import Path
+ import hashlib, json, re, sys, tomllib
+ root = Path(__file__).resolve().parents[1]
+-manifest = json.loads((root/'verification/frozen.json').read_text())
++manifest = json.loads((root/'verification/holmes-frozen.json').read_text())
+ for name, digest in manifest.items():
+     actual = hashlib.sha256((root/name).read_bytes()).hexdigest()
+     if actual != digest:
+         sys.exit(f'FROZEN SPECIFICATION MISMATCH: {name}')
+ print(f'Frozen source hashes match ({len(manifest)} files).')
+-for p in list((root/'NFUTopos').glob('*.lean')) + [root/'NFUTopos.lean', root/'Solution.lean']:
++active = sorted((root/'Holmes').rglob('*.lean')) + sorted((root/'integration').rglob('*.lean')) + [root/n for n in ('Holmes.lean', 'HolmesConsistencyDraft.lean', 'Audit.lean', 'DraftAudit.lean', 'FinalAudit.lean', 'AllAxioms.lean', 'HolmesEndpointAudit.lean')]
++for p in active:
+     # Simple lexical check: remove nested Lean block comments and line comments.
+     s = p.read_text(); out = []; i = 0; depth = 0
+     while i < len(s):
+@@ -23,11 +24,11 @@ for p in list((root/'NFUTopos').glob('*.lean')) + [root/'NFUTopos.lean', root/'S
+         out.append(s[i]); i += 1
+     if depth: sys.exit(f'Unclosed comment: {p.name}')
+     s = ''.join(out)
+-    if re.search(r'\b(sorry|admit|sorryAx|axiom|unsafe)\b', s):
++    if re.search(r'\b(sorry|admit|sorryAx|unsafe)\b', s) or re.search(r'^\s*(?:(?:private|protected|public)\s+)?axiom\s+', s, re.M):
+         sys.exit(f'Forbidden proof token in {p.name}')
+-    if re.search(r'^\s*import\s+Challenge\b', s, re.M):
+-        sys.exit(f'Challenge imported by solution: {p.name}')
+-print('Static source placeholder/import scan: PASS (Challenge excluded).')
+-json.loads((root/'comparator.json').read_text())
++    if re.search(r'^\s*(?:public\s+)?import\s+(?:Challenge|Solution|NFUTopos)(?:\.|\b)', s, re.M):
++        sys.exit(f'Legacy/fixture import in Holmes source: {p.name}')
++print(f'Static Holmes source placeholder/import scan: PASS ({len(active)} files; legacy NFUTopos excluded).')
++json.loads((root/'verification/nanoda.json').read_text())
+ tomllib.loads((root/'lakefile.toml').read_text())
+ print('JSON/TOML parse: PASS. No Lean or semantic claim follows.')
+diff --git a/scripts/five-lock.sh b/scripts/five-lock.sh
+index 99de64f874c30f12418980603972c2dc3983f48d..95e34ab2e35f66ece9e591deda35957a3eb999be 100644
+--- a/scripts/five-lock.sh
++++ b/scripts/five-lock.sh
+@@ -1,38 +1,29 @@
+ #!/usr/bin/env bash
++# Holmes driver. The older NFUTopos Comparator is a different development.
+ set -euo pipefail
+ cd "$(dirname "$0")/.."
+ python3 scripts/check-source.py
+-mkdir -p verification/logs
++python3 scripts/check-endpoints.py
+ if ! command -v lean >/dev/null || ! command -v lake >/dev/null; then
+-  echo 'BLOCKED: Lean and Lake are not installed. NO LOCKS PASSED.' >&2
++  echo 'BLOCKED: Lean and Lake are not installed. No fresh kernel checks performed.' >&2
+   exit 2
+ fi
+-# Elan shims expose lean and lake, but not every bundled independent kernel.
+-# Resolve the selected toolchain's actual bin directory before Comparator.
+ if command -v elan >/dev/null; then
+   lean_bin="$(dirname "$(elan which lean)")"
+ else
+   lean_bin="$(lean --print-prefix)/bin"
+ fi
+ export PATH="$lean_bin:$PATH"
+-printf 'Selected Lean toolchain bin: %s\n' "$lean_bin" | tee verification/logs/checker-path.txt
+-for checker in leanchecker-paranoid lean4lean nanoda_bin con-leche con-ron; do
+-  if [[ ! -x "$lean_bin/$checker" ]]; then
+-    echo "BLOCKED: bundled checker missing: $lean_bin/$checker" | tee -a verification/logs/checker-path.txt >&2
++for checker in leanexport leanchecker nanoda_bin; do
++  if ! command -v "$checker" >/dev/null; then
++    echo "BLOCKED: missing $checker" >&2
+     exit 2
+   fi
+-  printf '%s: %s\n' "$checker" "$lean_bin/$checker" | tee -a verification/logs/checker-path.txt
+ done
+-lean --version | tee verification/logs/lean-version.txt
+-lake --version | tee verification/logs/lake-version.txt
+-# This is only the build of the development, not a pass of the endpoint.
+-lake build NFUTopos Solution 2>&1 | tee verification/logs/build.txt
+-lake env lean --trust=0 NFUTopos.lean 2>&1 | tee verification/logs/trust-zero.txt
+-lake env lean --trust=0 Solution.lean 2>&1 | tee verification/logs/solution-trust-zero.txt
+-# Fail closed unless all final statements, including the syntactic bridge, exist.
+-python3 scripts/check-endpoints.py
+-# Comparator's paranoid mode uses the default kernel and the five bundled
+-# independent/paranoid checkers: exact statements and allowed axioms included.
+-lake comparator --paranoid 2>&1 | tee verification/logs/comparator.txt
+-# Semantic audits are deliberately separate and cannot be inferred from this log.
+-echo 'Comparator completed; review all checker logs and separately approve S1–S7.'
++# Never overwrite the archived evidence from the successful Holmes run.
++export HOLMES_VERIFICATION_LOGS="${HOLMES_VERIFICATION_LOGS:-verification/ci-holmes}"
++bash scripts/verify-final.sh
++# The static check also ensures Lake has not silently changed the frozen pins.
++python3 scripts/check-source.py
++printf '%s\n' 'Holmes build, axiom audit, endpoint checks and Lean/Nanoda replay completed.' \
++  'No claim of a five-backend Comparator run or fresh human semantic certification.'
+diff --git a/scripts/verify-final.sh b/scripts/verify-final.sh
+index 04f7ee93370ba53fae51f68681c2e397653eb131..d092716ec602047b11edde734e0e4ade48caa745 100644
+--- a/scripts/verify-final.sh
++++ b/scripts/verify-final.sh
+@@ -1,7 +1,7 @@
+ #!/usr/bin/env bash
+ set -euo pipefail
+ cd "$(dirname "$0")/.."
+-logs=verification/current
++logs="${HOLMES_VERIFICATION_LOGS:-verification/current}"
+ mkdir -p "$logs"
+ 
+ lean --version | tee "$logs/toolchain.log"
+@@ -25,10 +25,11 @@ for package in manifest["packages"]:
+ PY
+ 
+ lake clean HolmesTopos
+-lake build 2>&1 | tee "$logs/build.log"
++lake build Holmes HolmesConsistencyDraft HolmesIntegration 2>&1 | tee "$logs/build.log"
+ lake env lean Audit.lean > "$logs/baseline-axioms.log" 2>&1
+ lake env lean DraftAudit.lean > "$logs/draft-axioms.log" 2>&1
+ lake env lean FinalAudit.lean > "$logs/principal-statements.log" 2>&1
++lake env lean --trust=0 HolmesEndpointAudit.lean > "$logs/exact-endpoint-types.log" 2>&1
+ lake env lean AllAxioms.lean > "$logs/all-axioms.log" 2>&1
+ 
+ export_file=$(mktemp)
+@@ -48,3 +49,7 @@ lake env leanexport MathlibFinal HolmesConsistencyDraft -- \
+ sha256sum "$export_file" | awk '{print $1}' > "$logs/export-sha256.log"
+ leanchecker --from-export "$export_file" 2>&1 | tee "$logs/kernel-replay.log"
+ nanoda_bin verification/nanoda.json < "$export_file" 2>&1 | tee "$logs/nanoda.log"
++
++# Do not treat a successful process exit with reported typechecker errors as a pass.
++grep -Fq 'Lean default kernel accepts the solution' "$logs/kernel-replay.log"
++grep -Eq 'Checked [0-9]+ declarations with no typechecker errors' "$logs/nanoda.log"
+diff --git a/verification/CI-REPAIR.md b/verification/CI-REPAIR.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..36010ea930cbbdd7bee4c8bd00f7b2dec7b1b96a
+--- /dev/null
++++ b/verification/CI-REPAIR.md
+@@ -0,0 +1,47 @@
++# Holmes CI configuration repair
++
++The uploaded branch combined a Holmes-specific Lake project and previously
++recorded Holmes verification with an older NFUTopos workflow. The command
++`lake build NFUTopos Solution` failed because neither target is declared.
++Moreover, the old preflight and comparator checked a different mathematical
++development. Changing just the first build command would not resolve that.
++
++Changes in this repair:
++
++- `scripts/five-lock.sh` invokes the existing Holmes `verify-final.sh` and
++  resolves the toolchain binaries. It checks Holmes endpoints and uses a
++  separate CI log directory.
++- `scripts/check-source.py` scans Holmes and its integration/audit modules,
++  not the historical NFUTopos code. Its scan is lexical and supplementary.
++- `verification/holmes-frozen.json` pins the existing source and target prose,
++  original target digest, toolchain, Lake configuration and dependency manifest.
++  The original `verification/frozen.json`, which belongs to NFUTopos, is retained.
++- `HolmesEndpointAudit.lean` checks both relative-consistency theorem types
++  explicitly. `scripts/check-endpoints.py` performs only static name checks.
++- `scripts/verify-final.sh` builds the actual three libraries, runs the new
++  endpoint audit and checks recorded success messages of the Lean and Nanoda
++  replay programs. Existing full-project axiom audit and exported declarations
++  are retained.
++- The workflow uses the pinned manifest rather than `lake update`, checks
++  hashes before fetching the cache and uploads the fresh Holmes CI logs.
++
++No existing Lean file, mathematical proof, dependency pin or frozen prose
++has been modified. All archived evidence is preserved. In particular the
++legacy Challenge, Solution, comparator.json and legacy verification reports
++are not evidence for the Holmes endpoint.
++
++Local checks in this repair: the new static preflight passes (72 Lean files),
++endpoint names are present, shell syntax passes, and the original target hash
++matches. A driver attempt stops with exit 2 because Lean/Lake are absent.
++No fresh kernel run, additional independent checker run or fresh semantic
++certification has been performed. In the uploaded archive the existing
++Holmes-specific reports record a successful full build (1466 jobs), an audit
++of 5278 declarations, and export replay by Lean and Nanoda (7630 declarations,
++zero typechecker errors, one pretty-printer diagnostic). These are supplied
++historical logs, not a newly reproduced result.
++
++The existing Holmes semantic/deductive equivalence proofs are checked as part
++of the build/replay. The comparison with frozen English prose retains the
++qualifications in CURRENT.md. Running the five extra legacy Comparator
++backends against independently frozen Holmes fixtures is not part of this
++configuration repair; do not report those as passed for Holmes.
+diff --git a/verification/holmes-frozen.json b/verification/holmes-frozen.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..f6d64f59fd8db2f5c54686bdeeb063e6bb86fc0f
+--- /dev/null
++++ b/verification/holmes-frozen.json
+@@ -0,0 +1,9 @@
++{
++  "specification/TARGET-v1.md": "8bccec72930be28058c6cda3ce9942ce8a74c49b19d36851762ce72ab50e6706",
++  "specification/SHA256SUMS": "ce08fde49c8bcf99105d9865e4776b05edf044ac6082b58604c53074e768d82b",
++  "specification/SOURCE-ZC-LR-v2.md": "9af56b6d9f03601a081c8d0273477c8ac8d9cc5d33c42e296bcffa607f37c5a5",
++  "specification/SOURCE-ZC-RANK-LR-v1.md": "5b0c186b149ed2e877c4f05b9ec2b7f3648bb699b8b0f294b00fa3c3a5a29a49",
++  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
++  "lakefile.toml": "067305450476d8c6e9f013ff4bb316eb982e58f33988a7938fa2c7677168ee30",
++  "lake-manifest.json": "69e46573ac38504197369f7ae540cf48e62b9bb1efdd9fd9ea4850ab87e4998b"
++}
