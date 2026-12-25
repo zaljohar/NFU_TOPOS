@@ -20,13 +20,13 @@ Our expansion adds a relation $F$ coding certain objects by objects with no memb
 
 An elementary topos has finite limits, exponentials and a subobject classifier. A monomorphism is an arrow cancellable on the left, and an epimorphism is cancellable on the right. A section of $f:A\to B$ is a map $r:B\to A$ with $fr=1_B$. Nondegeneracy means the initial and terminal objects are nonisomorphic. We use the categorical formulation of Lawvere's Elementary Theory of the Category of Sets (ETCS) with Choice [8] as a nondegenerate elementary topos with a terminal generator, a natural numbers object and a section for every epimorphism. A terminal generator means that maps from the terminal object distinguish parallel arrows. The natural numbers object is specified by the recursion property in §5.2. We also verify Boolean subobjects explicitly in §5.1.
 
-**Theorem 1.** Let $T$ be the theory of §2, and write $\operatorname{Con}_{\rm tab}$ for absence of a finite refutation in the calculus of §6.
+**Theorem 1.** Let $T$ be the theory of §2, and write $\mathrm{Con}_{\rm tab}$ for absence of a finite refutation in the calculus of §6.
 
 1. In every model of $T$, the coded category is a nondegenerate elementary topos. It contains every set of sets and the set of all sets. For each object $A$ there is an object admitting no monomorphism into $A$. Neither the domain of $F$ nor its subclass of objects with no members is represented by a set.
-2. If $\operatorname{Con}_{\rm tab}(\mathrm{ZFC})$ holds, then $\operatorname{Con}_{\rm tab}(T)$ holds. A single model of $T$ satisfies part 1 and has a coded category with a natural numbers object, Boolean subobjects, a terminal generator and a section for every epimorphism.
+2. If $\mathrm{Con}_{\rm tab}(\mathrm{ZFC})$ holds, then $\mathrm{Con}_{\rm tab}(T)$ holds. A single model of $T$ satisfies part 1 and has a coded category with a natural numbers object, Boolean subobjects, a terminal generator and a section for every epimorphism.
 3. In any model of $T$, the four additional properties in part 2 hold together if and only if every surjective NFU set-function between NFU sets has a section given by an NFU set-function.
 
-**Corollary (ETCS on large NFU sets).** If $\operatorname{Con}_{\rm tab}(\mathrm{ZFC})$ holds, there exists a model of the extension $T$ of NFU whose coded category is a model of Lawvere's ETCS with Choice and in which every ambient set of sets, including the set of all ambient sets, is an object of that category.
+**Corollary (ETCS on large NFU sets).** If $\mathrm{Con}_{\rm tab}(\mathrm{ZFC})$ holds, there exists a model of the extension $T$ of NFU whose coded category is a model of Lawvere's ETCS with Choice and in which every ambient set of sets, including the set of all ambient sets, is an object of that category.
 
 Theorem 1(2) gives all the required properties in a single expansion. More generally, the coded category of every model of $T$ with ambient splitting Choice is a model of ETCS with Choice by Theorem 1(1) and (3). Ambient splitting Choice is the requirement that every surjective NFU set-function between ambient sets has an NFU set-function section. The base axioms already give a nondegenerate elementary topos with a terminal generator, Boolean subobjects and a natural numbers object.
 
