@@ -17,10 +17,10 @@ In a Boffa model there are two membership relations to distinguish. The ambient 
 **Theorem 1.1 (Relative consistency).** Let ZC be Zermelo set theory with full first-order Separation, Foundation, Infinity and Choice in its well-ordering form. Let LR be the scheme defined below. Let $T_{\mathrm{H}}$ be the first-order theory specified in Section 5. Then
 
 $$
-\operatorname{Con}(\mathsf{ZC}+\mathsf{LR})\implies\operatorname{Con}(T_{\mathrm H}),
+\mathrm{Con}(\mathsf{ZC}+\mathsf{LR})\implies\mathrm{Con}(T_{\mathrm H}),
 $$
 
-where $\operatorname{Con}(T)$ means that there is no formal derivation of falsity from $T$ in classical first-order logic with equality.
+where $\mathrm{Con}(T)$ means that there is no formal derivation of falsity from $T$ in classical first-order logic with equality.
 
 The source language is pure membership with equality. The Zermelo axioms include Extensionality, Empty Set, Pairing, Union and Power Set. The following definition specifies precisely what rank existence the proof uses. Call $d$ a good rank if there are a nonzero limit ordinal $\lambda$, an inductive set $w \in \lambda$, and a set-coded history $h$ on $\lambda + 1$, such that $h(\lambda ) = d$ and
 
@@ -32,7 +32,7 @@ An inductive set contains $\varnothing$ and is closed under $x \mapsto x \cup \{
 
 ## 2 Producing a moved rank
 
-Assume $\operatorname{Con}(\mathsf{ZC}+\mathsf{LR})$. We first produce a model and then pass to a model with a membership automorphism. All assertions of rank, ordinal, subset, finiteness internal to a model, and well-ordering inside a model are evaluated there.
+Assume $\mathrm{Con}(\mathsf{ZC}+\mathsf{LR})$. We first produce a model and then pass to a model with a membership automorphism. All assertions of rank, ordinal, subset, finiteness internal to a model, and well-ordering inside a model are evaluated there.
 
 ### 2.1 From a consistent theory to a model
 
@@ -143,10 +143,10 @@ Its arrow into $a$ is the inclusion. If $h : c \to a$ satisfies $fh = gh$, each 
 **Exponentials.** Separate from $\mathcal{P}_{\mathcal{M}}(a \times b)$ the graphs with domain exactly $a$, values in $b$, and unique output at each input. Call the result $b^{a}$. The evaluation graph is separated from $(b^{a}\times a)\times b$ by the condition
 
 $$
-\operatorname{ev}(q,x)=y\iff\langle x,y\rangle\in q.
+\mathrm{ev}(q,x)=y\iff\langle x,y\rangle\in q.
 $$
 
-Given $f : c \times a \to b$, separate for each $z \in c$ the graph $q_{z}$ from $a \times b$ by the condition $\langle x, y\rangle \in q_{z}$ iff $\langle\langle z,x\rangle,y\rangle\in f$. Each $q_{z}$ is a member of $b^{a}$. To form the transpose, separate from $c \times b^{a}$ the pairs $\langle z, q\rangle$ for which $q$ satisfies this condition on all $x, y$. This constructs a graph directly from a bounded set of potential pairs. At every pair $(z, x)$ its evaluation gives $f(z, x)$, so $\operatorname{ev}\circ(\widehat{f}\times 1_a)=f$. Conversely, that equation forces a proposed value at $z$ to agree with $q_{z}$ on every edge, hence to equal $q_{z}$ by graph extensionality. This argument includes empty products and empty function domains. For arbitrary choices of product cones, the comparison maps with the pair products are inverse because their composites have the same two projections as the identities. Transport along these maps gives the same existence and uniqueness for every test cone.
+Given $f : c \times a \to b$, separate for each $z \in c$ the graph $q_{z}$ from $a \times b$ by the condition $\langle x, y\rangle \in q_{z}$ iff $\langle\langle z,x\rangle,y\rangle\in f$. Each $q_{z}$ is a member of $b^{a}$. To form the transpose, separate from $c \times b^{a}$ the pairs $\langle z, q\rangle$ for which $q$ satisfies this condition on all $x, y$. This constructs a graph directly from a bounded set of potential pairs. At every pair $(z, x)$ its evaluation gives $f(z, x)$, so $\mathrm{ev}\circ(\widehat{f}\times 1_a)=f$. Conversely, that equation forces a proposed value at $z$ to agree with $q_{z}$ on every edge, hence to equal $q_{z}$ by graph extensionality. This argument includes empty products and empty function domains. For arbitrary choices of product cones, the comparison maps with the pair products are inverse because their composites have the same two projections as the identities. Transport along these maps gives the same existence and uniqueness for every test cone.
 
 **Classifier and points.** An element of $a$ gives a constant map $1\to a$, and every map from 1 arises this way. Two parallel maps agreeing after every such point have the same values. There is no map $1\to0$, so the category is nondegenerate. If a mono $m : a \to b$ sends $x$ and $x'$ to the same value, its composites with the corresponding points agree, and cancellation gives $x = x'$. Conversely, injectivity gives left cancellation pointwise.
 
